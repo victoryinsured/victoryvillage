@@ -58,6 +58,7 @@ The plans, the Toolkit-vs-Pro comparison and the four Strategy Sessions live on 
 | Victory Toolkit (job-hunting tools only) | $47/month | `https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee` (membership page, plus the home page hero and closing buttons) |
 | Victory Society Pro (Toolkit + community, workshops, co-working, deeper analysis) | $97/month | `https://link.fastpaydirect.com/payment-link/6b0b4f45906a8b62055da9cb` (membership page) |
 | 1:1 Strategy Session | $100 one-time add-on, 10 per quarter | "Claim a Session" and the four "Book this session" links scroll to the **Book Your Strategy Session** panel on the membership page, which holds the GHL booking calendar (widget `BWLUOaYsIjb80FvxDmVh`) |
+| $197 offer (coming soon) | $197 | `https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd`. Saved for later; not on any page yet |
 | Career assessment | | `https://thevictoryvillage.com/assessment` ("Try the Career Assessment" and the hero button on the home page) |
 
 Search each file for `LINK:` to find every button. **Log In** and every **Manage Subscription** link (footers and the cancel FAQs) go to the portal login, `https://portal.thevictoryvillage.com`.
