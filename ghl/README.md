@@ -37,7 +37,7 @@ The hero follows the Career Intelligence Map mockup:
 - Under the panel, the **Explore Your Career Path — $47/month** button (payment link) and the fine print.
 - The headline stays on one line, and the hero is sized to the screen height so the menu, headline, map and button fill the screen when the page opens, and the icon strip starts just below the bottom edge (checked down to a 1280×720 laptop screen).
 - A soft white and blush wash sits over the photo (behind the text and map) to lighten the hero. Adjust it in the `BLUSH LIGHT` style block: raise the numbers like `.30` and `.26` to make it lighter, lower them to make it darker.
-- Until someone clicks, the map cycles through all five backgrounds. On phones the columns become rows; below laptop width the menu collapses into the menu button.
+- Until someone clicks, the map cycles through all five backgrounds. On phones the columns become rows. The top bar has only the logo, **Log In** and **Join the Society** (the menu links were removed); on phones only Join the Society shows.
 
 To change a background or its roles, edit `WEBS` in the last `<script>` of `victory-village-home.html` (`skills`, `roles`, `grow`). To add a background, add an entry to `WEBS` and its key to `ORDER`.
 
@@ -51,7 +51,7 @@ Your Career Match photo is **built into the page**, so it shows up as soon as yo
 The gold buttons glow gently and a light sweeps across them every few seconds. To tone the glow down, lower the numbers inside `@keyframes vv-glow`. To remove the light sweep, delete the `#vv .btn::after` rule. Visitors whose device is set to reduce motion see a still glow with no animation.
 
 ## Offers and links
-The plans, the Toolkit-vs-Pro comparison and the four Strategy Sessions live on the **membership page**. The home page has a short **Membership** band that sends people there, and its menu has a **Membership** link and a **Join the Society** button.
+The plans, the Toolkit-vs-Pro comparison and the four Strategy Sessions live on the **membership page**. The home page has a short **Membership** band that sends people there, and the top bar's **Join the Society** button goes there too.
 
 | Offer | Price | Button link |
 |---|---|---|
