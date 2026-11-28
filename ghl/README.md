@@ -34,7 +34,7 @@ The hero follows the Career Intelligence Map mockup:
 - Centered header: "THE CAREER INTELLIGENCE MAP" between two gold lines, the italic headline "From Your Experience to Real Opportunities", and the intro line.
 - A glowing gold-edged glass panel with four columns: **Your Experience** (clickable; the selected one is gold) → **Transferable Skills** (dark pills with icons) → **Claims Roles** (cream pills with icons) → **Expanded Opportunities** (dark outlined pills).
 - Gold lines gather into a glowing junction between columns and fan back out; dotted gold lines run to the expanded opportunities. Small gold dots travel along the lines. Hovering any pill lights up its whole route.
-- Under the panel, the **Explore Your Career Path — $47/month** button (Stripe link) and the fine print.
+- Under the panel, the **Explore Your Career Path — $47/month** button (payment link) and the fine print.
 - The headline stays on one line, and the hero is sized to the screen height so the menu, headline, map and button fill the screen when the page opens, and the icon strip starts just below the bottom edge (checked down to a 1280×720 laptop screen).
 - A soft white and blush wash sits over the photo (behind the text and map) to lighten the hero. Adjust it in the `BLUSH LIGHT` style block: raise the numbers like `.30` and `.26` to make it lighter, lower them to make it darker.
 - Until someone clicks, the map cycles through all five backgrounds. On phones the columns become rows; below laptop width the menu collapses into the menu button.
@@ -55,7 +55,7 @@ The plans, the Toolkit-vs-Pro comparison and the four Strategy Sessions live on 
 
 | Offer | Price | Button link |
 |---|---|---|
-| Victory Toolkit (job-hunting tools only) | $47/month | `https://buy.stripe.com/8x28wO80u6Hl6s2f9AdMI01` (membership page, plus the home page hero and closing buttons) |
+| Victory Toolkit (job-hunting tools only) | $47/month | `https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee` (membership page, plus the home page hero and closing buttons) |
 | Victory Society Pro (Toolkit + community, workshops, co-working, deeper analysis) | $97/month | placeholder `https://checkout.thevictoryvillage.com` |
 | 1:1 Strategy Session | $100 one-time add-on, 10 per quarter | "Claim a Session" and the four "Book this session" links scroll to the **Book Your Strategy Session** panel on the membership page, which holds the GHL booking calendar (widget `BWLUOaYsIjb80FvxDmVh`) |
 | Career assessment | | placeholder: "Try the Career Assessment" on the home page still goes to `https://checkout.thevictoryvillage.com` until you send the assessment link |
@@ -84,5 +84,7 @@ What's on the page:
 
 ## Career Assessment page
 `victory-village-assessment.html` is a 10-question assessment in the same style as the sales hero. Visitors answer one question per screen, enter their name and email, and see their **Career Lane**, the claims roles to target, the skills they bring, where it can lead, and the right offer (the $47 Toolkit for people just starting, a $100 Strategy Session for people with claims experience, a license, or interview trouble).
+
+**Coming from the membership page:** when someone types their job in the "What do you do now?" box and clicks **Find my path**, the assessment opens with their job shown at the top. If it matches one of the question-1 fields (nurse → Nursing or healthcare, bank teller → Banking, and so on), question 1 is answered for them and they start on question 2; a **Change it** link lets them pick again. If it doesn't match, they start at question 1 as usual. Their typed job also shows on the results screen and is sent to GHL as `current_job`. The matching words live in `FIELD_WORDS` in the script.
 
 Every finished assessment is sent to GoHighLevel through an Inbound Webhook. Paste the webhook URL into `var WEBHOOK_URL = '';` near the top of the script. Full GHL steps are in `career-assessment-survey.md` under "Quick setup for the assessment page". The "Try the Career Assessment" button on the sales page links to `/assessment`.

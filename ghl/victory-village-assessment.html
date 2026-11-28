@@ -171,6 +171,9 @@
   #vva .page-head h1 { white-space: nowrap; font-size: clamp(32px, min(4.5vw, 6.6vh), 74px); line-height: 1.08; margin: clamp(10px, 1.6vh, 18px) 0 clamp(8px, 1.2vh, 14px); text-shadow: 0 2px 18px rgba(40,20,14,.55); }
   #vva .page-head .lead { font-size: clamp(15px, 2.05vh, 20px); color: #e6dccd; max-width: 900px; margin: 0 auto; text-wrap: balance; text-shadow: 0 2px 18px rgba(40,20,14,.55); }
   #vva .card { width: min(1000px, 100%); border-radius: 24px; background: linear-gradient(180deg, rgba(30,21,16,.70), rgba(14,10,7,.78)); box-shadow: 0 0 24px rgba(242,196,107,.28), 0 0 70px rgba(217,164,65,.14), 0 40px 80px rgba(0,0,0,.55); }
+  #vva .from { border: 1px solid rgba(217,164,65,.45); background: rgba(217,164,65,.08); border-radius: 16px; padding: 14px 18px; margin: 0 auto 22px; max-width: 520px; font-size: 15px; color: var(--muted); }
+  #vva .from b { color: var(--gold-light); font-weight: 600; }
+  #vva .from button { color: var(--gold-light); text-decoration: underline; font-size: 13px; margin-left: 6px; background: none; border: 0; cursor: pointer; font-family: inherit; }
   #vva .intro-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 26px; }
   #vva .intro-item { border: 1px solid rgba(233,220,203,.22); border-radius: 16px; padding: 18px 12px; background: rgba(11,9,7,.5); }
   #vva .intro-item b { display: block; font-family: var(--serif); font-weight: 600; font-size: 38px; line-height: 1; color: var(--gold-light); }
@@ -219,7 +222,7 @@
   var WEBHOOK_URL = '';
 
   // LINK: offers shown on the results screen
-  var TOOLKIT_URL = 'https://buy.stripe.com/8x28wO80u6Hl6s2f9AdMI01';
+  var TOOLKIT_URL = 'https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee';
   var SESSION_URL = 'https://thevictoryvillage.com/membership#vv-booking';
   var PRO_URL = 'https://thevictoryvillage.com/membership';
 
@@ -294,13 +297,35 @@
     return 'starting';
   }
 
+  /* What the visitor typed on the membership page ("What do you do now?") arrives as ?job=...
+     If it matches a field below, question 1 is answered for them and they start on question 2. */
+  var JOB = '';
+  try { JOB = (new URLSearchParams(location.search).get('job') || '').replace(/\s+/g, ' ').trim().slice(0, 60); } catch (e) {}
+  var FIELD_WORDS = [
+    [/nurs|\b(rn|lpn|lvn|cna|emt)\b|medic|health|hospital|clinic|caregiv|pharm|dental|patient|therap|physician|doctor/i, 'Nursing or healthcare'],
+    [/militar|army|navy|marine|air force|coast guard|veteran|soldier|national guard/i, 'Military'],
+    [/gov|federal|state (worker|employee|job)|city|county|postal|usps|dmv|public sector|police|officer|correction|social work|irs/i, 'Government or public sector'],
+    [/bank|teller|financ|loan|credit|accounting|accountant|bookkeep|insurance|mortgage|collection/i, 'Banking, finance or insurance sales'],
+    [/customer|call cent|call-cent|service rep|support rep|help ?desk|csr\b/i, 'Customer service or call center'],
+    [/warehouse|logistic|construct|trade|driver|truck|forklift|electric|plumb|carpent|mechanic|factory|manufactur|shipping|roof|hvac|weld|landscap/i, 'Warehouse, logistics, construction or trades'],
+    [/retail|cashier|sales associate|store|restaurant|server|waiter|waitress|bartend|hotel|hospitality|barista|food|cook|chef/i, 'Retail or hospitality'],
+    [/admin|office|assistant|reception|secretary|clerk|data entry|\bhr\b|human resources|paralegal/i, 'Administrative or office support']
+  ];
+  var JOB_FIELD = '';
+  if (JOB) for (var w = 0; w < FIELD_WORDS.length; w++) if (FIELD_WORDS[w][0].test(JOB)) { JOB_FIELD = FIELD_WORDS[w][1]; break; }
+
   var card = document.getElementById('vva-card'), head = document.querySelector('#vva .page-head');
   var answers = {}, i = -1, contact = {};
+  if (JOB_FIELD) answers.field = JOB_FIELD;
   function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
 
   function intro() {
     head.hidden = false;
-    card.innerHTML = '<div class="step center">' +
+    var from = '';
+    if (JOB) from = JOB_FIELD
+      ? '<p class="from">Your current job: <b>' + esc(JOB) + '</b><br>We matched it to <b>' + esc(JOB_FIELD) + '</b>, so question 1 is done for you.<button type="button" id="vva-reset">Change it</button></p>'
+      : '<p class="from">Your current job: <b>' + esc(JOB) + '</b><br>We&rsquo;ll build your results around it.</p>';
+    card.innerHTML = '<div class="step center">' + from +
       '<div class="intro-grid">' +
       '<div class="intro-item"><b>10</b><span>Quick questions</span></div>' +
       '<div class="intro-item"><b>3 min</b><span>Start to finish</span></div>' +
@@ -308,7 +333,9 @@
       '</div>' +
       '<button class="btn big" type="button" id="vva-start">Start My Assessment <span aria-hidden="true">&rarr;</span></button>' +
       '<p class="hint" style="margin-top:14px">Free &middot; Your results show right away</p></div>';
-    document.getElementById('vva-start').onclick = function () { i = 0; question(); };
+    document.getElementById('vva-start').onclick = function () { i = answers.field && JOB_FIELD ? 1 : 0; question(); };
+    var reset = document.getElementById('vva-reset');
+    if (reset) reset.onclick = function () { i = 0; question(); };
   }
 
   function question() {
@@ -390,7 +417,7 @@
       first_name: contact.first_name, last_name: contact.last_name, email: contact.email, phone: contact.phone,
       career_lane: lane.name, lane_tag: lane.tag, readiness: ready, readiness_tag: 'assessment-' + ready,
       tags: [lane.tag, 'assessment-' + ready, 'assessment-complete'],
-      field: answers.field, years: answers.years, claims_experience: answers.claims_exp, license: answers.license,
+      current_job: JOB, field: answers.field, years: answers.years, claims_experience: answers.claims_exp, license: answers.license,
       strengths: (answers.strengths || []).join(', '), work_style: answers.work_style, travel: answers.travel,
       timeline: answers.timeline, obstacle: answers.obstacle, salary_goal: answers.salary,
       source: 'Victory Career Assessment', submitted_at: new Date().toISOString(), page: location.href
@@ -406,7 +433,7 @@
     card.innerHTML = '<div class="step">' +
       '<div class="eyebrow">' + esc(contact.first_name) + ', your Career Lane is</div>' +
       '<div class="lane-name">' + esc(lane.name) + '</div>' +
-      '<p class="sub">' + esc(lane.intro) + '</p>' +
+      '<p class="sub">' + (JOB ? 'Coming from ' + esc(JOB) + ': ' : '') + esc(lane.intro) + '</p>' +
       '<div class="res-grid">' +
       '<div class="res-box full"><h3>Claims roles to target</h3>' + pills(lane.roles, 'role') + '</div>' +
       '<div class="res-box"><h3>Skills you’re bringing</h3>' + pills(lane.skills) + '</div>' +

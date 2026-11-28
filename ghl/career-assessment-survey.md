@@ -15,7 +15,7 @@
    - **Wait 2 days → Send email:** the follow-up from Part 4, only to contacts without a purchase tag.
 6. **Test three times** with different answers (for example a nurse, a warehouse worker who wants field work, and a customer service rep who wants a desk job) and check each contact gets the right tags and email.
 
-**What the page sends to GHL:** `first_name`, `last_name`, `email`, `phone`, `career_lane`, `lane_tag`, `readiness` (`ready` or `starting`), `readiness_tag`, `tags`, `field`, `years`, `claims_experience`, `license`, `strengths`, `work_style`, `travel`, `timeline`, `obstacle`, `salary_goal`, `source`, `submitted_at`, `page`.
+**What the page sends to GHL:** `first_name`, `last_name`, `email`, `phone`, `career_lane`, `lane_tag`, `readiness` (`ready` or `starting`), `readiness_tag`, `tags`, `current_job` (what they typed on the membership page, if anything), `field`, `years`, `claims_experience`, `license`, `strengths`, `work_style`, `travel`, `timeline`, `obstacle`, `salary_goal`, `source`, `submitted_at`, `page`.
 
 ---
 
@@ -234,7 +234,7 @@ Every email uses the same frame. Fill in the lane block.
 
 **If tagged `assessment-starting` (recommend the Toolkit)**
 > **Your next step:** the Victory Toolkit gives you the AI Victory Coach, job matching for your lane, and an application tracker so you can start applying with focus instead of guessing.
-> **[Get the Victory Toolkit — $47/month →]** (link: `https://buy.stripe.com/8x28wO80u6Hl6s2f9AdMI01`)
+> **[Get the Victory Toolkit — $47/month →]** (link: `https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee`)
 > Cancel anytime.
 
 **If tagged `assessment-ready` (recommend a Strategy Session)**
