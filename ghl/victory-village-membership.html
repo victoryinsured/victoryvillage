@@ -251,6 +251,16 @@
     background: radial-gradient(ellipse at 50% 0%, rgba(64,6,6,.85), transparent 70%), var(--card);
     box-shadow: 0 0 50px rgba(64,6,6,.55);
   }
+  #vv .plan.soon { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 34px; padding: 30px 34px; border: 1.5px dashed rgba(217,164,65,.5); background: linear-gradient(100deg, rgba(64,6,6,.55), rgba(20,14,10,.9) 60%), var(--card); }
+  #vv .plan.soon .soon-badge { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .2em; color: #1a1208; background: var(--gold); padding: 4px 11px; border-radius: 3px; }
+  #vv .plan.soon .soon-main { flex: 1; }
+  #vv .plan.soon h3 { margin-top: 12px; }
+  #vv .plan.soon .soon-main p { color: #e3d9ca; font-size: 15px; margin-top: 6px; max-width: 560px; }
+  #vv .plan.soon .price { margin: 0; white-space: nowrap; }
+  #vv .plan.soon .soon-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 4px; border: 1px solid var(--gold-soft); color: var(--gold-light); font-size: 13.5px; font-weight: 600; letter-spacing: .04em; white-space: nowrap; cursor: default; }
+  @media (max-width: 900px) { #vv .plan.soon { flex-direction: column; align-items: flex-start; gap: 16px; } }
+  #vv .light .plan.soon { background: linear-gradient(100deg, #fbf1ef, #ffffff 60%); border-color: rgba(176,122,34,.5); }
+  #vv .light .plan.soon .soon-main p, #vv .light .plan.soon .soon-btn { color: inherit; }
   #vv .badge-limited { background: var(--burgundy); color: var(--gold-light); border: 1px solid var(--gold); }
   #vv .plan .spots { font-size: 13px; color: var(--gold-light); margin: 22px 0 14px; padding: 10px 12px; border: 1px dashed var(--gold-soft); border-radius: 4px; text-align: center; }
   #vv .price small { white-space: nowrap; }
@@ -785,6 +795,18 @@
           <p class="spots">Only 10 sessions are open each quarter. When they&rsquo;re gone, they&rsquo;re gone.</p>
           <!-- LINK: scrolls to the strategy session booking calendar -->
           <a class="btn" href="#vv-booking">Claim a Session <span class="arrow">&rarr;</span></a>
+        </div>
+
+        <!-- COMING SOON: $197 tier. To launch it, replace the <span class="soon-btn"> with:
+             <a class="btn" href="https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd">Join now &rarr;</a>   (LINK: $197 checkout) -->
+        <div class="plan soon">
+          <div class="soon-main">
+            <span class="soon-badge">COMING SOON</span>
+            <h3>A New Victory Society Tier</h3>
+            <p>Our most hands-on level of support is on the way. Members will be the first to hear when it opens.</p>
+          </div>
+          <div class="price">$197</div>
+          <span class="soon-btn" aria-disabled="true">Coming Soon</span>
         </div>
       </div>
     </div>

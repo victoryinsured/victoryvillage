@@ -159,6 +159,13 @@
   #vvm .plan li { display: flex; gap: 10px; font-size: 14.5px; color: var(--ink-2); }
   #vvm .plan li .ico { width: 18px; height: 18px; color: var(--gold); margin-top: 2px; }
   #vvm .plan .btn { width: 100%; }
+  #vvm .plan.soon { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 30px; border: 1.5px dashed #dcc08a; background: linear-gradient(100deg, #fbeee9, #fffaf2 60%); }
+  #vvm .plan.soon .soon-main { flex: 1; }
+  #vvm .plan.soon .soon-main p { font-size: 15px; color: var(--ink-2); margin-top: 4px; max-width: 560px; }
+  #vvm .plan.soon h3 { margin: 10px 0 0; }
+  #vvm .plan.soon .price { margin: 0; white-space: nowrap; }
+  #vvm .plan.soon .soon-btn { display: inline-flex; padding: 12px 22px; border-radius: 999px; border: 1px dashed #cfae74; color: var(--gold); font: 600 14.5px var(--sans); white-space: nowrap; cursor: default; }
+  #vvm .soon-tag { display: inline-block; font: 600 10.5px var(--sans); letter-spacing: 2px; text-transform: uppercase; color: #fff; background: var(--gold); border-radius: 999px; padding: 5px 11px; }
   #vvm .plans-note { text-align: center; margin-top: 18px; font-size: 13.5px; color: var(--muted); }
 
   /* faq */
@@ -198,7 +205,8 @@
   @media (max-width: 960px) {
     #vvm .hero .wrap { grid-template-columns: 1fr; }
     #vvm .panels, #vvm .feats, #vvm .plans { grid-template-columns: 1fr 1fr; }
-    #vvm .panel:last-child, #vvm .plan:last-child { grid-column: 1 / -1; }
+    #vvm .panel:last-child, #vvm .plans .plan:nth-child(3) { grid-column: 1 / -1; }
+    #vvm .plan.soon { flex-direction: column; align-items: flex-start; gap: 14px; }
     #vvm .faq { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 640px) {
@@ -397,6 +405,17 @@
         </ul>
         <!-- LINK: strategy session booking (membership page calendar) -->
         <a class="btn ghost" href="https://thevictoryvillage.com/membership#vv-booking">Claim a session</a>
+      </div>
+      <!-- COMING SOON: $197 tier. To launch it, replace the <span class="soon-btn"> with:
+           <a class="btn dark" href="https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd">Join now</a>   (LINK: $197 checkout) -->
+      <div class="plan soon rv">
+        <div class="soon-main">
+          <span class="soon-tag">Coming soon</span>
+          <h3>A new Victory Society tier</h3>
+          <p>Our most hands-on level of support is on the way. Members will be the first to hear when it opens.</p>
+        </div>
+        <div class="price">$197</div>
+        <span class="soon-btn" aria-disabled="true">Coming soon</span>
       </div>
     </div>
     <p class="plans-note">Cancel anytime. Questions? <a href="https://thevictoryvillage.com/support" style="color:var(--burg);text-decoration:underline">Visit the Help Center</a>.</p>
