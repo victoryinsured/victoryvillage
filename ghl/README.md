@@ -60,7 +60,7 @@ The plans, the Toolkit-vs-Pro comparison and the four Strategy Sessions live on 
 | 1:1 Strategy Session | $100 one-time add-on, 10 per quarter | "Claim a Session" and the four "Book this session" links scroll to the **Book Your Strategy Session** panel on the membership page, which holds the GHL booking calendar (widget `BWLUOaYsIjb80FvxDmVh`) |
 | Career assessment | | `https://thevictoryvillage.com/assessment` ("Try the Career Assessment" and the hero button on the home page) |
 
-Search each file for `LINK:` to find every button. **Log In** goes to `https://portal.thevictoryvillage.com`.
+Search each file for `LINK:` to find every button. **Log In** and every **Manage Subscription** link (footers and the cancel FAQs) go to the portal login, `https://portal.thevictoryvillage.com`.
 
 ## Membership page
 Set it up like the others (full-width section, Custom JS/HTML element, page background `#0b0907`). It has: a hero that matches the sales page (desk photo with the blush light, a menu with only Log In and Join Victory Society, the italic headline, and a glowing panel with the three offers), How It Works in three steps, the three plans, a Toolkit-vs-Pro comparison table, the four Strategy Sessions, membership FAQs, and a closing call to action. The FAQ about upgrading says members contact support to switch plans; change it if upgrading works another way.
