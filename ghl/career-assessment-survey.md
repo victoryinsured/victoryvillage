@@ -11,7 +11,7 @@
 5. **Add these workflow actions:**
    - **Create/Update Contact:** map `first_name`, `last_name`, `email` and `phone` from the webhook. Map `career_lane` to a custom field called "Career Lane" (create it under Settings → Custom Fields). Map any answers you want to keep, such as `field`, `license`, `obstacle` and `salary_goal`.
    - **Add Tag:** add the tags from the webhook: `lane_tag`, `readiness_tag` and `assessment-complete`.
-   - **If/Else on `readiness`:** if it's `ready`, send the results email with the Strategy Session closing; otherwise send it with the Toolkit closing. Use `{{contact.career_lane}}` in the email, or make one email per lane using the lane tag.
+   - **If/Else on `readiness`:** if it's `ready`, send the results email with the Career Diagnostic closing; otherwise send it with the Toolkit closing. Use `{{contact.career_lane}}` in the email, or make one email per lane using the lane tag.
    - **Wait 2 days → Send email:** the follow-up from Part 4, only to contacts without a purchase tag.
 6. **Test three times** with different answers (for example a nurse, a warehouse worker who wants field work, and a customer service rep who wants a desk job) and check each contact gets the right tags and email.
 
@@ -30,7 +30,7 @@
 1. The visitor answers 10 questions, one per slide.
 2. On the last slide they give their name and email to "see my results."
 3. A GHL workflow reads two answers (Q1 background and Q6 work style) and picks one of five **Career Lanes**. It tags the contact and emails them that lane's results.
-4. A second answer pair (Q3 and Q4) sets a **Readiness** tag that decides whether the email pushes the $47 Toolkit or a $100 Strategy Session.
+4. A second answer pair (Q3 and Q4) sets a **Readiness** tag that decides whether the email pushes the $47 Toolkit or the $27 Career Diagnostic (which leads to the $197 Strategist Call).
 5. The visitor lands on a thank-you page that tells them their results are in their inbox.
 
 The five lanes match the Career Map on the sales page:
@@ -167,8 +167,8 @@ In each branch:
 
 | If… | Tag | What the email recommends |
 |---|---|---|
-| Q3 = "I've worked in claims before" or "working in claims now", **or** Q4 = has a license | `assessment-ready` | **$100 Strategy Session** (Job Placement Strategy or Positioning) |
-| Q9 = "applying but not getting interviews" or "interviews but no offers" | `assessment-ready` | **$100 Strategy Session** (Job Placement Strategy) |
+| Q3 = "I've worked in claims before" or "working in claims now", **or** Q4 = has a license | `assessment-ready` | **$27 Career Diagnostic**, then the Strategist Call |
+| Q9 = "applying but not getting interviews" or "interviews but no offers" | `assessment-ready` | **$27 Career Diagnostic**, then the Strategist Call |
 | Everything else | `assessment-starting` | **$47 Victory Toolkit** |
 
 Then:
@@ -237,9 +237,9 @@ Every email uses the same frame. Fill in the lane block.
 > **[Get the Victory Toolkit — $47/month →]** (link: `https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee`)
 > Cancel anytime.
 
-**If tagged `assessment-ready` (recommend a Strategy Session)**
-> **Your next step:** you already have experience to work with. A 1:1 Strategy Session with Victoria looks at your exact situation and shows you what to change so you start landing interviews and offers. Only 10 sessions open each quarter.
-> **[Book a Strategy Session — $100 →]** (link: `https://api.leadconnectorhq.com/widget/booking/BWLUOaYsIjb80FvxDmVh`)
+**If tagged `assessment-ready` (recommend the Career Diagnostic)**
+> **Your next step:** you already have experience to work with. The $27 Career Diagnostic looks deeper at your exact situation and unlocks a Strategist Call with Victoria to walk you through what to change (only 10 calls a month).
+> **[Get the Career Diagnostic — $27 →]** (link: the Career Diagnostic payment link, once it exists)
 
 ---
 

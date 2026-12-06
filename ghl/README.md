@@ -3,7 +3,7 @@
 | File | Page | Suggested GHL path |
 |---|---|---|
 | `victory-village-home.html` | Home / career assessment page | `/` |
-| `victory-village-membership.html` | Membership page (plans, compare, strategy sessions) | `/membership` |
+| `victory-village-membership.html` | Membership page (plans, add-ons, compare, Strategist Call) | `/membership` |
 | `victory-village-support.html` | Customer support page | `/support` |
 | `victory-village-assessment.html` | Career Assessment (10 questions, email step, Career Lane results) | `/assessment` |
 
@@ -51,14 +51,15 @@ Your Career Match photo is **built into the page**, so it shows up as soon as yo
 The gold buttons glow gently and a light sweeps across them every few seconds. To tone the glow down, lower the numbers inside `@keyframes vv-glow`. To remove the light sweep, delete the `#vv .btn::after` rule. Visitors whose device is set to reduce motion see a still glow with no animation.
 
 ## Offers and links
-The plans, the Toolkit-vs-Pro comparison and the four Strategy Sessions live on the **membership page**. The home page has a short **Membership** band that sends people there, and the top bar's **Join the Society** button goes there too.
+**Pricing (Dec 2026):** three plans ($47 Toolkit, $97 Pro, $197 Elite) and two add-ons (the $27 Career Diagnostic, and the $197 Strategist Call with Victoria, which needs the diagnostic first and is limited to 10 a month). Only Elite includes the AI applier and auto-add to tracker; on the Toolkit and Pro members add jobs and apply themselves. The plans, add-ons, the three-plan comparison and the Strategist Call steps live on the **membership page**. The public booking calendar was removed so the call cannot be booked without the diagnostic; it is booked in the portal. The home page has a short **Membership** band that sends people there, and the top bar's **Join the Society** button goes there too.
 
 | Offer | Price | Button link |
 |---|---|---|
 | Victory Toolkit (job-hunting tools only) | $47/month | `https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee` (membership page, plus the home page hero and closing buttons) |
 | Victory Society Pro (Toolkit + community, workshops, co-working, deeper analysis) | $97/month | `https://link.fastpaydirect.com/payment-link/6b0b4f45906a8b62055da9cb` (membership page) |
-| 1:1 Strategy Session | $100 one-time add-on, 10 per quarter | "Claim a Session" and the four "Book this session" links scroll to the **Book Your Strategy Session** panel on the membership page, which holds the GHL booking calendar (widget `BWLUOaYsIjb80FvxDmVh`) |
-| $197 tier (coming soon) | $197 | `https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd`. Shown as a "Coming soon" card under the plans on the membership page and mockup, with no working button yet. To launch it, follow the COMING SOON comment above the card. |
+| Victory Society Elite (Pro + AI applier + auto-add to tracker) | $197/month | `https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd` (membership page, mockup). The name "Elite" is a placeholder until the plan name is confirmed. |
+| Career Diagnostic | $27 one time | **PLACEHOLDER** `https://thevictoryvillage.com/career-diagnostic` until the GHL payment link exists (membership page, mockup, assessment results). Search `Career Diagnostic checkout`. |
+| Strategist Call with Victoria | $197 one time, 10 a month, after the diagnostic | No public checkout on purpose: the page explains the steps and sends people to log in, where the portal checks the diagnostic was bought. |
 | Career assessment | | `https://thevictoryvillage.com/assessment` ("Try the Career Assessment" and the hero button on the home page) |
 
 Search each file for `LINK:` to find every button. **Log In** goes to the Student Portal (Moodle), `https://portal.thevictoryvillage.com`. **Manage Subscription** links and the cancel FAQs tell members to email support@victoryinsured.com to cancel, because subscriptions are paid through GHL, not Moodle. Cancel them in GHL by hand.

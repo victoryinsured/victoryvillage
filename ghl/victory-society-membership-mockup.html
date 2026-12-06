@@ -161,6 +161,7 @@
   #vvm .plan .btn { width: 100%; }
   #vvm .plan.soon { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 30px; border: 1.5px dashed #dcc08a; background: linear-gradient(100deg, #fbeee9, #fffaf2 60%); }
   #vvm .plan.soon .soon-main { flex: 1; }
+  #vvm .plan.soon .btn { width: auto; flex: none; padding-left: 26px; padding-right: 26px; }
   #vvm .plan.soon .soon-main p { font-size: 15px; color: var(--ink-2); margin-top: 4px; max-width: 560px; }
   #vvm .plan.soon h3 { margin: 10px 0 0; }
   #vvm .plan.soon .price { margin: 0; white-space: nowrap; }
@@ -359,7 +360,7 @@
   <section class="sec wrap" id="vvm-plans">
     <div class="head rv">
       <h2>Choose your <em>membership</em></h2>
-      <p>Month to month. Start with the tools, or get the full Society.</p>
+      <p>Month to month. Start with the tools, join the full Society, or let Elite apply for you.</p>
     </div>
     <div class="plans">
       <div class="plan rv">
@@ -377,7 +378,7 @@
         <a class="btn ghost" href="https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee">Start the Toolkit</a>
       </div>
       <div class="plan best rv">
-        <span class="badge">Most complete</span>
+        <span class="badge">Most popular</span>
         <span class="tag">Victory Society Pro</span>
         <h3>The full Society</h3>
         <div class="price">$97<small> /month</small></div>
@@ -393,29 +394,37 @@
         <a class="btn dark" href="https://link.fastpaydirect.com/payment-link/6b0b4f45906a8b62055da9cb">Join Victory Society Pro</a>
       </div>
       <div class="plan rv">
-        <span class="tag">Add-on</span>
-        <h3>1:1 Strategy Session</h3>
-        <div class="price">$100<small> /session</small></div>
-        <p class="for">Time with Victoria on one big decision. Only 10 per quarter.</p>
+        <span class="tag">Victory Society Elite</span>
+        <h3>Applications sent for you</h3>
+        <div class="price">$197<small> /month</small></div>
+        <p class="for">For people who want applications going out even on busy weeks.</p>
         <ul>
-          <li><svg class="ico"><use href="#m-check"/></svg>Golden Nugget Session</li>
-          <li><svg class="ico"><use href="#m-check"/></svg>Career Lane Session</li>
-          <li><svg class="ico"><use href="#m-check"/></svg>Job Placement Strategy</li>
-          <li><svg class="ico"><use href="#m-check"/></svg>Positioning Session</li>
+          <li><svg class="ico"><use href="#m-check"/></svg>Everything in Pro</li>
+          <li><svg class="ico"><use href="#m-check"/></svg>AI applier, within the target roles and limits you set</li>
+          <li><svg class="ico"><use href="#m-check"/></svg>Matched jobs added to your tracker automatically</li>
         </ul>
-        <!-- LINK: strategy session booking (membership page calendar) -->
-        <a class="btn ghost" href="https://thevictoryvillage.com/membership#vv-booking">Claim a session</a>
+        <!-- LINK: Victory Society Elite checkout ($197/month) -->
+        <a class="btn ghost" href="https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd">Join Victory Society Elite</a>
       </div>
-      <!-- COMING SOON: $197 tier. To launch it, replace the <span class="soon-btn"> with:
-           <a class="btn dark" href="https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd">Join now</a>   (LINK: $197 checkout) -->
       <div class="plan soon rv">
         <div class="soon-main">
-          <span class="soon-tag">Coming soon</span>
-          <h3>A new Victory Society tier</h3>
-          <p>Our most hands-on level of support is on the way. Members will be the first to hear when it opens.</p>
+          <span class="soon-tag">Add-on &middot; start here</span>
+          <h3>Career Diagnostic</h3>
+          <p>A guided look at your work history and strengths, with your preliminary career insights. It also unlocks the Strategist Call.</p>
+        </div>
+        <div class="price">$27</div>
+        <!-- LINK: Career Diagnostic checkout ($27). PLACEHOLDER until the GHL payment link is ready. -->
+        <a class="btn dark" href="https://thevictoryvillage.com/career-diagnostic">Get the diagnostic</a>
+      </div>
+      <div class="plan soon rv">
+        <div class="soon-main">
+          <span class="soon-tag">10 per month</span>
+          <h3>Strategist Call with Victoria</h3>
+          <p>A 1:1 call where Victoria walks you through your Career Diagnostic and what to do next. Available after the diagnostic; book it in the portal.</p>
         </div>
         <div class="price">$197</div>
-        <span class="soon-btn" aria-disabled="true">Coming soon</span>
+        <!-- LINK: the call is booked in the portal after the diagnostic -->
+        <a class="btn ghost" href="https://thevictoryvillage.com/membership#vv-booking">How it works</a>
       </div>
     </div>
     <p class="plans-note">Cancel anytime. Questions? <a href="https://thevictoryvillage.com/support" style="color:var(--burg);text-decoration:underline">Visit the Help Center</a>.</p>
@@ -430,9 +439,9 @@
       </div>
       <div id="vvm-faq">
         <div class="qa open"><button type="button">Do I need claims experience to join?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>No. Most members come from banking, healthcare, customer service, warehouse and government jobs. The Career Assessment shows how your experience transfers, and the starter training covers the basics.</p></div></div></div>
-        <div class="qa"><button type="button">What&rsquo;s the difference between the Toolkit and Pro?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>The $47 Toolkit gives you the job-hunting tools: the AI Victory Coach, job matching, the application tracker and the resource library. The $97 Pro membership adds the private community, live workshops, co-working and a deeper review of your resume, profile and skill gaps.</p></div></div></div>
-        <div class="qa"><button type="button">Does Victory Society apply to jobs for me?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>You send your own applications, so every one sounds like you. We help you find the right roles, revamp your resume for each one, and keep track of every application and follow-up.</p></div></div></div>
-        <div class="qa"><button type="button">What is a 1:1 Strategy Session?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>A private session with Victoria focused on one decision: your Golden Nugget, your Career Lane, a job placement strategy or how you position yourself. Sessions are $100 each, and only 10 open each quarter.</p></div></div></div>
+        <div class="qa"><button type="button">What&rsquo;s the difference between the Toolkit, Pro and Elite?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>The $47 Toolkit gives you the job-hunting tools: the AI Victory Coach, job matching, the application tracker and the resource library. The $97 Pro membership adds the private community, live workshops, co-working and a deeper review of your resume, profile and skill gaps. The $197 Elite membership adds the AI applier and adds matched jobs to your tracker for you.</p></div></div></div>
+        <div class="qa"><button type="button">Does Victory Society apply to jobs for me?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>On the Toolkit and Pro, you add jobs to your tracker and send your own applications, and we help you find the right roles and keep track of every application. On Elite, the AI applier sends applications for you to jobs that match the target roles and limits you set.</p></div></div></div>
+        <div class="qa"><button type="button">What is the Strategist Call?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>A $197 one-on-one call where Victoria walks you through your $27 Career Diagnostic and what to do next. Take the diagnostic first, then book the call in the portal. Only 10 calls open each month.</p></div></div></div>
         <div class="qa"><button type="button">Can I cancel anytime?<svg class="ico"><use href="#m-plus"/></svg></button><div class="ans"><div><p>Yes. Memberships are month to month. Email <a href="mailto:support@victoryinsured.com?subject=Cancel%20my%20subscription">support@victoryinsured.com</a> to cancel, and you keep access until the end of the month you paid for.</p></div></div></div>
       </div>
     </div>

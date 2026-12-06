@@ -223,7 +223,8 @@
 
   // LINK: offers shown on the results screen
   var TOOLKIT_URL = 'https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee';
-  var SESSION_URL = 'https://thevictoryvillage.com/membership#vv-booking';
+  // LINK: Career Diagnostic checkout ($27). PLACEHOLDER until the GHL payment link is ready.
+  var SESSION_URL = 'https://thevictoryvillage.com/career-diagnostic';
   var PRO_URL = 'https://thevictoryvillage.com/membership';
 
   var Q = [
@@ -424,8 +425,8 @@
     });
     function pills(list, cls) { return '<div class="pills">' + list.map(function (t) { return '<span class="pill ' + (cls || '') + '">' + esc(t) + '</span>'; }).join('') + '</div>'; }
     var next = ready === 'ready'
-      ? '<div class="eyebrow">Your next step</div><p>You already have experience to work with. A 1:1 Strategy Session with Victoria looks at your exact situation and shows you what to change so you start landing interviews and offers. Only 10 sessions open each quarter.</p>' +
-        '<a class="btn" href="' + SESSION_URL + '">Book a Strategy Session &mdash; $100 <span aria-hidden="true">&rarr;</span></a>' +
+      ? '<div class="eyebrow">Your next step</div><p>You already have experience to work with. The $27 Career Diagnostic looks deeper at your exact situation, and unlocks a Strategist Call with Victoria to walk you through what to change so you start landing interviews and offers (only 10 calls a month).</p>' +
+        '<a class="btn" href="' + SESSION_URL + '">Get the Career Diagnostic &mdash; $27 <span aria-hidden="true">&rarr;</span></a>' +
         '<p class="fine">Prefer to start on your own? <a href="' + TOOLKIT_URL + '">Get the Victory Toolkit for $47/month</a>.</p>'
       : '<div class="eyebrow">Your next step</div><p>The Victory Toolkit gives you the AI Victory Coach, job matching for your lane, and an application tracker so you can start applying with focus instead of guessing.</p>' +
         '<a class="btn" href="' + TOOLKIT_URL + '">Get the Victory Toolkit &mdash; $47/month <span aria-hidden="true">&rarr;</span></a>' +
