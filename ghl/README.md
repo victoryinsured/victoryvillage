@@ -85,7 +85,7 @@ What's on the page:
 - **Live Chat** opens the GHL chat widget if it's installed (Sites → Chat Widget); otherwise it falls back to email.
 
 ## Career Assessment page
-`victory-village-assessment.html` is a 10-question assessment in the same style as the sales hero. Visitors answer one question per screen, enter their name and email, and see their **Career Lane**, the claims roles to target, the skills they bring, where it can lead, and the right offer (the $47 Toolkit for people just starting, a $100 Strategy Session for people with claims experience, a license, or interview trouble).
+`victory-village-assessment.html` is a 10-question assessment in the same style as the sales hero. Visitors answer one question per screen, enter their name and email, and see their **Career Lane**, the claims roles to target, the skills they bring, where it can lead, and the right offer (the $47 Toolkit for people just starting, the $27 Career Diagnostic (which leads to the $197 Strategist Call) for people with claims experience, a license, or interview trouble).
 
 **Coming from the membership page:** when someone types their job in the "What do you do now?" box and clicks **Find my path**, the assessment opens with their job shown at the top. If it matches one of the question-1 fields (nurse → Nursing or healthcare, bank teller → Banking, and so on), question 1 is answered for them and they start on question 2; a **Change it** link lets them pick again. If it doesn't match, they start at question 1 as usual. Their typed job also shows on the results screen and is sent to GHL as `current_job`. The matching words live in `FIELD_WORDS` in the script.
 
