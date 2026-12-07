@@ -1,13 +1,13 @@
 # Victory Society pages for GoHighLevel
 
-| File | Page | Suggested GHL path |
-|---|---|---|
-| `victory-village-home.html` | Home / career assessment page | `/` |
-| `victory-village-membership.html` | Membership page (plans, add-ons, compare, Strategist Call) | `/membership` |
-| `victory-village-support.html` | Customer support page | `/support` |
-| `victory-village-assessment.html` | Career Assessment (10 questions, email step, Career Lane results) | `/assessment` |
+| File | Page | GHL page address (on victoryinsured.com) | Page background |
+|---|---|---|---|
+| `victory-village-home.html` | Victory Society Sales Page | `victoryinsured.com/victorysociety` | `#0b0907` |
+| `victory-village-membership.html` | Membership (plans, add-ons, compare, Strategist Call) | `victoryinsured.com/victorysociety-membership` | `#0b0907` |
+| `victory-village-support.html` | Help Center | `victoryinsured.com/victorysociety-support` | `#fbf7f2` |
+| `victory-village-assessment.html` | Free Career Assessment (10 questions, email step, Career Lane results) | `victoryinsured.com/victorysociety-assessment` | `#0b0907` |
 
-The pages link to each other through `https://thevictoryvillage.com/membership` and `https://thevictoryvillage.com/support`. If you publish a page at a different path, search all three files for `/membership"` or `/support"` and update it.
+The sales pages live in GHL on `victoryinsured.com` (so GHL ad tracking works). Members sign in to the portal at `joinvictorysociety.com/login`. The pages link to each other through the four addresses above; if GHL gives a page a different address, search the files for `victoryinsured.com/victorysociety` and update it. Legal pages and the support-ticket and Career Diagnostic placeholders still point to `thevictoryvillage.com`.
 
 `victory-village-home.html` is the whole page in one file: styles, content and a little script.
 
@@ -60,7 +60,7 @@ The gold buttons glow gently and a light sweeps across them every few seconds. T
 | Victory Society Elite (Pro + AI applier + auto-add to tracker) | $197/month | `https://link.fastpaydirect.com/payment-link/6b0b4f91906a8b62055da9cd` (membership page, mockup). The name "Elite" is a placeholder until the plan name is confirmed. |
 | Career Diagnostic | $27 one time | **PLACEHOLDER** `https://thevictoryvillage.com/career-diagnostic` until the GHL payment link exists (membership page, mockup, assessment results). Search `Career Diagnostic checkout`. |
 | Strategist Call with Victoria | $197 one time, 10 a month, after the diagnostic | No public checkout on purpose: the page explains the steps and sends people to log in, where the portal checks the diagnostic was bought. |
-| Career assessment | | `https://thevictoryvillage.com/assessment` ("Try the Career Assessment" and the hero button on the home page) |
+| Career assessment | | `https://victoryinsured.com/victorysociety-assessment` ("Try the Career Assessment" and the hero button on the home page) |
 
 Search each file for `LINK:` to find every button. **Log In** and "Log in to book" go to the Victory Society sign-in, `https://joinvictorysociety.com` (emailed code). Support articles about courses, certificates and password resets still point to the Moodle Student Portal, `https://portal.thevictoryvillage.com`. **Manage Subscription** links and the cancel FAQs tell members to email support@victoryinsured.com to cancel, because subscriptions are paid through GHL, not Moodle. Cancel them in GHL by hand.
 
