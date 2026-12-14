@@ -226,6 +226,11 @@
   // LINK: Career Diagnostic checkout ($27). PLACEHOLDER until the GHL payment link is ready.
   var SESSION_URL = 'https://thevictoryvillage.com/career-diagnostic';
   var PRO_URL = 'https://victoryinsured.com/victorysociety-membership';
+  // LINK: 5-Day Challenge tickets (used when the visitor arrives from the challenge page with ?ref=challenge)
+  // $27 Career Strategist: PLACEHOLDER until the $27 Square payment link is created in GHL.
+  var CHALLENGE_VIP_URL = 'https://portal.vicstudents.com/join';
+  // $47/month Victory Insider = the existing Victory Society $47 link
+  var CHALLENGE_INSIDER_URL = 'https://portal.vicstudents.com/join';
 
   var Q = [
     { id: 'field', text: 'What’s your current or most recent field?', type: 'one', opts: [
@@ -312,6 +317,9 @@
     [/retail|cashier|sales associate|store|restaurant|server|waiter|waitress|bartend|hotel|hospitality|barista|food|cook|chef/i, 'Retail or hospitality'],
     [/admin|office|assistant|reception|secretary|clerk|data entry|\bhr\b|human resources|paralegal/i, 'Administrative or office support']
   ];
+  var REF = '';
+  try { REF = (new URLSearchParams(location.search).get('ref') || '').toLowerCase(); } catch (e) {}
+  var CHALLENGE = REF === 'challenge';
   var JOB_FIELD = '';
   if (JOB) for (var w = 0; w < FIELD_WORDS.length; w++) if (FIELD_WORDS[w][0].test(JOB)) { JOB_FIELD = FIELD_WORDS[w][1]; break; }
 
@@ -417,14 +425,20 @@
     send({
       first_name: contact.first_name, last_name: contact.last_name, email: contact.email, phone: contact.phone,
       career_lane: lane.name, lane_tag: lane.tag, readiness: ready, readiness_tag: 'assessment-' + ready,
-      tags: [lane.tag, 'assessment-' + ready, 'assessment-complete'],
+      tags: [lane.tag, 'assessment-' + ready, 'assessment-complete'].concat(CHALLENGE ? ['challenge-dec26-registered', 'challenge-ticket-free'] : []),
+      challenge: CHALLENGE ? 'Dec 17-21, 2026 8 PM EST' : '',
       current_job: JOB, field: answers.field, years: answers.years, claims_experience: answers.claims_exp, license: answers.license,
       strengths: (answers.strengths || []).join(', '), work_style: answers.work_style, travel: answers.travel,
       timeline: answers.timeline, obstacle: answers.obstacle, salary_goal: answers.salary,
-      source: 'Victory Career Assessment', submitted_at: new Date().toISOString(), page: location.href
+      source: CHALLENGE ? '5-Day Claims Career Challenge registration' : 'Victory Career Assessment', submitted_at: new Date().toISOString(), page: location.href
     });
     function pills(list, cls) { return '<div class="pills">' + list.map(function (t) { return '<span class="pill ' + (cls || '') + '">' + esc(t) + '</span>'; }).join('') + '</div>'; }
-    var next = ready === 'ready'
+    var next = CHALLENGE
+      ? '<div class="eyebrow">You&rsquo;re officially registered!</div><p><b>The 5-Day Six-Figure Claims Career Challenge</b> &middot; December 17&ndash;21, 2026 &middot; live nightly at 8 PM EST &middot; bonus session December 22. Replays through December 31. Watch your email for your access details.</p>' +
+        '<p>Want to go deeper? The <b>Career Strategist</b> VIP ticket adds the in-depth assessment and your personalized career intelligence report.</p>' +
+        '<a class="btn" href="' + CHALLENGE_VIP_URL + '">Upgrade to Career Strategist &mdash; $27 one-time <span aria-hidden="true">&rarr;</span></a>' +
+        '<p class="fine">Or <a href="' + CHALLENGE_INSIDER_URL + '">join Victory Society as a Victory Insider for $47/month</a> (renews monthly until you cancel; includes the $27 VIP experience).</p>'
+      : ready === 'ready'
       ? '<div class="eyebrow">Your next step</div><p>You already have experience to work with. The $27 Career Diagnostic looks deeper at your exact situation, and unlocks a Strategist Call with Victoria to walk you through what to change so you start landing interviews and offers (only 10 calls a month).</p>' +
         '<a class="btn" href="' + SESSION_URL + '">Get the Career Diagnostic &mdash; $27 <span aria-hidden="true">&rarr;</span></a>' +
         '<p class="fine">Prefer to start on your own? <a href="' + TOOLKIT_URL + '">Get the Victory Toolkit for $47/month</a>.</p>'
