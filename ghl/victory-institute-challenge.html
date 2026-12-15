@@ -575,6 +575,50 @@
                               50% { box-shadow: 0 0 0 9px rgba(201,162,74,.16), 0 0 44px rgba(214,160,40,.95), 0 0 100px rgba(214,160,40,.55), 0 14px 30px rgba(110,80,20,.35); } }
   @media (max-width: 920px) { #vch .both .btn.mega.both-mega { width: 100%; } }
   @media (max-width: 560px) { #vch .both .btn.mega.both-mega { padding: 20px 18px; font-size: 19px; } }
+
+  /* hero v2: copy left, career map right (map replaces the photo) */
+  #vch .hero .wrap.hero-split { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 44px; align-items: center; width: min(1200px, 100% - 32px); padding: 46px 0 56px; }
+  #vch .hero-copy2 { text-align: left; }
+  #vch .hero-copy2 .campaign { margin-top: 16px; }
+  #vch .hero .hero-copy2 h1 { white-space: normal; font-size: clamp(42px, 5vw, 72px); line-height: 1.02; margin: 18px 0 16px; }
+  #vch .hero .hero-copy2 h1 em { display: block; }
+  #vch .hero .hero-copy2 p.sales { font-size: clamp(18px, 1.6vw, 21px); max-width: 560px; margin: 0; }
+  #vch .hero-copy2 p.signature { margin: 22px 0 16px; font-size: clamp(12px, 1.1vw, 14.5px); letter-spacing: .16em; padding: 12px 20px; }
+  #vch .hero .hero-copy2 p.desc { margin: 0 0 24px; max-width: 540px; font-size: 16.5px; }
+  #vch .hero-copy2 .btn.big { padding: 18px 30px; }
+  #vch .hero-copy2 .cta-sub { margin-top: 10px; }
+  #vch .hero .hero-copy2 p.replay-note { text-align: left; margin: 14px 0 0; padding: 0; }
+  #vch .hero .hero-split .map-card { margin: 0; padding: 0; max-width: none; }
+  #vch .hero .hero-split .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 22px 18px 24px; }
+  #vch .hero .hero-split .col-label { font-size: 9.5px; letter-spacing: .14em; white-space: normal; min-height: 2.6em; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 12px; }
+  #vch .hero .hero-split .mnode { font-size: 11.5px; padding: 8px 9px; gap: 6px; min-height: 36px; }
+  #vch .hero .hero-split .mnode .ico { width: 13px; height: 13px; }
+  #vch .hero .hero-split .col-nodes { gap: 9px; }
+  #vch .hero .hero-split p.map-hint { margin-top: 12px; }
+  @media (max-width: 1080px) {
+    #vch .hero .wrap.hero-split { grid-template-columns: 1fr; gap: 34px; }
+    #vch .hero-copy2 { text-align: center; }
+    #vch .hero .hero-copy2 p.sales, #vch .hero .hero-copy2 p.desc { margin-left: auto; margin-right: auto; }
+    #vch .hero-copy2 p.signature { margin-left: auto; margin-right: auto; }
+    #vch .hero .hero-copy2 p.replay-note { text-align: center; }
+    #vch .hero .hero-split .map-card { max-width: 860px; margin: 0 auto; width: 100%; }
+  }
+
+  /* every button glows so it reads as clickable (the two .mega buttons keep their stronger glow) */
+  #vch .btn:not(.mega) { position: relative; overflow: hidden; isolation: isolate; transition: transform .18s, box-shadow .2s, filter .2s; }
+  #vch .btn:not(.mega)::after { content: ""; position: absolute; top: 0; left: -70%; width: 45%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); transform: skewX(-20deg); animation: vch-shine 4.2s ease-in-out infinite; pointer-events: none; z-index: -1; }
+  #vch .btn.gold:not(.mega) { animation: vch-glow-gold 2.4s ease-in-out infinite; }
+  #vch .btn.green { animation: vch-glow-green 2.4s ease-in-out infinite; }
+  #vch .btn.outline-light { animation: vch-glow-outline 2.4s ease-in-out infinite; }
+  #vch .btn.outline-dark { animation: vch-glow-amber 2.4s ease-in-out infinite; border-color: var(--gold-d); }
+  #vch .btn:not(.mega):hover { transform: translateY(-2px) scale(1.02); filter: brightness(1.06); }
+  #vch .btn:not(.mega):hover .ico { transform: translateX(3px); }
+  #vch .btn .ico { transition: transform .2s; }
+  @keyframes vch-glow-gold { 0%,100% { box-shadow: 0 0 0 0 rgba(231,199,121,.0), 0 0 16px rgba(231,199,121,.45), 0 8px 22px rgba(0,0,0,.25); } 50% { box-shadow: 0 0 0 5px rgba(231,199,121,.18), 0 0 32px rgba(255,220,140,.75), 0 8px 22px rgba(0,0,0,.25); } }
+  @keyframes vch-glow-green { 0%,100% { box-shadow: 0 0 0 0 rgba(201,162,74,0), 0 0 12px rgba(201,162,74,.3); } 50% { box-shadow: 0 0 0 4px rgba(201,162,74,.3), 0 0 26px rgba(201,162,74,.55); } }
+  @keyframes vch-glow-outline { 0%,100% { box-shadow: 0 0 0 0 rgba(231,199,121,0), 0 0 10px rgba(231,199,121,.25); } 50% { box-shadow: 0 0 0 4px rgba(231,199,121,.16), 0 0 24px rgba(231,199,121,.5); } }
+  @keyframes vch-glow-amber { 0%,100% { box-shadow: 0 0 0 0 rgba(201,150,40,0), 0 0 10px rgba(201,150,40,.3); } 50% { box-shadow: 0 0 0 4px rgba(201,150,40,.22), 0 0 24px rgba(201,150,40,.55); } }
+  @media (prefers-reduced-motion: reduce) { #vch .btn, #vch .btn::after { animation: none !important; } }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -677,31 +721,32 @@
 
   <!-- HERO -->
   <section class="hero" id="vch-top">
-    <div class="wrap hero-center">
-      <div class="presented"><span>Presented by</span> Victory Institute</div>
-      <div class="campaign">New Year. New Career.</div>
-      <h1>Unlock Your <em>Career Gold!</em></h1>
-      <p class="sales">Give me just 5 days, and I&rsquo;ll show you how to leverage your experience to maximize your earning potential in the claims industry!</p>
-      <p class="signature"><span>Stop Starting Over.</span> <span>Start Capitalizing.</span></p>
-      <p class="desc">Discover your value. Explore higher-paying career opportunities. Position yourself for your next career move.</p>
-      <!-- LINK: free registration = the Career Assessment -->
-      <a class="btn gold big" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Yes! Help Me Unlock My Career Gold! <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
-      <div class="cta-sub">Reserve my FREE seat</div>
-    </div>
-
-    <!-- CAREER MAP (same interactive map as the Victory Society sales page) -->
-    <div class="map-card" aria-label="Career Intelligence Map">
-      <div class="map-cols" id="vch-map-cols">
-        <svg class="map-lines" id="vch-map-lines" aria-hidden="true"></svg>
-        <div class="map-col"><div class="col-label">Your Experience</div><div class="col-nodes" id="vch-col-bg" role="group" aria-label="Choose your background"></div></div>
-        <div class="map-col"><div class="col-label">Transferable Skills</div><div class="col-nodes" id="vch-col-skill"></div></div>
-        <div class="map-col"><div class="col-label">Claims Roles</div><div class="col-nodes" id="vch-col-role"></div></div>
-        <div class="map-col"><div class="col-label gold">Expanded Opportunities</div><div class="col-nodes" id="vch-col-grow"></div></div>
+    <div class="wrap hero-split">
+      <div class="hero-copy2">
+        <div class="presented"><span>Presented by</span> Victory Institute</div>
+        <div class="campaign">New Year. New Career.</div>
+        <h1>Unlock Your <em>Career Gold!</em></h1>
+        <p class="sales">Give me just 5 days, and I&rsquo;ll show you how to leverage your experience to maximize your earning potential in the claims industry!</p>
+        <p class="signature"><span>Stop Starting Over.</span> <span>Start Capitalizing.</span></p>
+        <p class="desc">Discover your value. Explore higher-paying career opportunities. Position yourself for your next career move.</p>
+        <!-- LINK: free registration = the Career Assessment -->
+        <a class="btn gold big" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Yes! Help Me Unlock My Career Gold! <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+        <div class="cta-sub">Reserve my FREE seat</div>
+        <p class="replay-note">Can&rsquo;t attend live? Replays are available through December 31.</p>
       </div>
-      <p class="map-hint">Pick your experience &middot; Hover a role to trace the route</p>
-      <p class="sr-only" id="vch-web-text" aria-live="polite"></p>
+      <!-- CAREER MAP (same interactive map as the Victory Society sales page) -->
+      <div class="map-card" aria-label="Career Intelligence Map">
+        <div class="map-cols" id="vch-map-cols">
+          <svg class="map-lines" id="vch-map-lines" aria-hidden="true"></svg>
+          <div class="map-col"><div class="col-label">Your Experience</div><div class="col-nodes" id="vch-col-bg" role="group" aria-label="Choose your background"></div></div>
+          <div class="map-col"><div class="col-label">Transferable Skills</div><div class="col-nodes" id="vch-col-skill"></div></div>
+          <div class="map-col"><div class="col-label">Claims Roles</div><div class="col-nodes" id="vch-col-role"></div></div>
+          <div class="map-col"><div class="col-label gold">Expanded Opportunities</div><div class="col-nodes" id="vch-col-grow"></div></div>
+        </div>
+        <p class="map-hint">Pick your experience &middot; Hover a role to trace the route</p>
+        <p class="sr-only" id="vch-web-text" aria-live="polite"></p>
+      </div>
     </div>
-    <p class="replay-note">Can&rsquo;t attend live? Replays are available through December 31.</p>
   </section>
 
   <!-- EVENT DETAILS -->
