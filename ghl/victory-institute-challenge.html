@@ -447,6 +447,93 @@
     #vch .sys-foot { flex-direction: column; gap: 2px; }
   }
   @media (prefers-reduced-motion: reduce) { #vch .free-badge { animation: none; } }
+
+  /* realistic claims system mock */
+  #vch .cs { max-width: 1080px; margin: 0 auto; border-radius: 14px; overflow: hidden; background: #f4f6f8; border: 1px solid rgba(231,199,121,.7); box-shadow: 0 40px 90px rgba(0,0,0,.5), 0 0 50px rgba(231,199,121,.18); font-family: var(--sans); color: #1f2933; text-align: left; }
+  #vch .cs .ico { width: 15px; height: 15px; stroke-width: 1.8; flex: none; }
+  #vch .cs-chrome { display: flex; align-items: center; gap: 6px; padding: 9px 14px; background: #e4e7eb; }
+  #vch .cs-chrome i { width: 10px; height: 10px; border-radius: 50%; background: #c3c9d0; }
+  #vch .cs-chrome i:first-child { background: #ec6a5e; } #vch .cs-chrome i:nth-child(2) { background: #f4bf4f; } #vch .cs-chrome i:nth-child(3) { background: #61c554; }
+  #vch .cs-url { margin-left: 12px; flex: 1; background: #fff; border-radius: 6px; padding: 4px 12px; font-size: 11.5px; color: #616e7c; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  #vch .cs-train { background: #fff4d6; color: #6b4d12; font-size: 12px; padding: 7px 16px; border-bottom: 1px solid #f0dca4; }
+  #vch .cs-train b { display: inline-block; background: #c9a24a; color: #1f1606; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; margin-right: 8px; }
+  #vch .cs-top { display: flex; align-items: center; gap: 18px; padding: 10px 16px; background: var(--green); color: #f1e8da; }
+  #vch .cs-brand { display: flex; align-items: center; gap: 8px; }
+  #vch .cs-brand .ico { color: var(--gold-l); width: 18px; height: 18px; }
+  #vch .cs-brand b { font: 700 14px var(--serif); color: #fffaf0; }
+  #vch .cs-brand span { font-size: 11px; color: #a99f88; border-left: 1px solid rgba(255,255,255,.2); padding-left: 8px; }
+  #vch .cs-search { flex: 1; max-width: 360px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.15); border-radius: 6px; padding: 6px 12px; font-size: 12px; color: #b9b1a0; }
+  #vch .cs-user { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; }
+  #vch .cs-user .av { width: 26px; height: 26px; border-radius: 50%; background: var(--gold); color: #1f1606; font: 700 9px/26px var(--sans); text-align: center; }
+  #vch .cs-main { display: grid; grid-template-columns: 196px 1fr; min-height: 380px; }
+  #vch .cs-nav { background: #fff; border-right: 1px solid #e4e7eb; padding: 14px 10px; display: flex; flex-direction: column; gap: 2px; }
+  #vch .cs-nav small { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #9aa5b1; padding: 0 10px 6px; }
+  #vch .cs-nav a { display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-radius: 6px; font-size: 12.5px; color: #3e4c59; }
+  #vch .cs-nav a.on { background: #e8f1ed; color: var(--green); font-weight: 600; box-shadow: inset 3px 0 0 var(--green3); }
+  #vch .cs-nav a .ico { color: #7b8794; }
+  #vch .cs-nav a.on .ico { color: var(--green3); }
+  #vch .cs-nav em { margin-left: auto; font-style: normal; font-size: 10.5px; background: #e4e7eb; color: #3e4c59; border-radius: 10px; padding: 1px 7px; }
+  #vch .cs-nav em.due { background: #c9a24a; color: #1f1606; }
+  #vch .cs-body { padding: 16px 18px 18px; min-width: 0; }
+  #vch .cs-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+  #vch .cs-crumb { font-size: 11px; color: #7b8794; }
+  #vch .cs-head h4 { font: 700 18px/1.3 var(--sans); color: #1f2933; margin-top: 2px; }
+  #vch .cs-head .st { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: 10.5px; font-weight: 600; background: #e3f4ea; color: #1b6b43; padding: 3px 8px; border-radius: 10px; }
+  #vch .cs-btns { display: flex; gap: 6px; }
+  #vch .cs-btns span { font-size: 11.5px; font-weight: 600; padding: 6px 11px; border-radius: 6px; background: #fff; border: 1px solid #cbd2d9; color: #3e4c59; }
+  #vch .cs-btns .pri { background: var(--green3); border-color: var(--green3); color: #fff; }
+  #vch .cs-facts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; margin: 14px 0; background: #e4e7eb; border: 1px solid #e4e7eb; border-radius: 8px; overflow: hidden; }
+  #vch .cs-facts div { background: #fff; padding: 8px 10px; }
+  #vch .cs-facts small, #vch .cs-acts small, #vch .cs-note small { display: block; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: #9aa5b1; }
+  #vch .cs-facts b { font-size: 12.5px; color: #1f2933; }
+  #vch .cs-tabs { display: flex; gap: 2px; border-bottom: 1px solid #cbd2d9; margin-bottom: 12px; overflow: hidden; }
+  #vch .cs-tabs span { font-size: 12px; padding: 7px 12px; color: #616e7c; white-space: nowrap; }
+  #vch .cs-tabs .on { color: var(--green); font-weight: 700; box-shadow: inset 0 -2px 0 var(--green3); }
+  #vch .cs-cols { display: grid; grid-template-columns: 1fr 230px; gap: 14px; }
+  #vch .cs-table { min-width: 0; }
+  #vch .cs-table table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e4e7eb; border-radius: 8px; overflow: hidden; font-size: 12px; }
+  #vch .cs-table th { text-align: left; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: #7b8794; background: #f5f7fa; padding: 8px 10px; border-bottom: 1px solid #e4e7eb; }
+  #vch .cs-table td { padding: 8px 10px; border-bottom: 1px solid #f0f2f4; color: #323f4b; }
+  #vch .cs-table tr:last-child td { border-bottom: 0; }
+  #vch .tag { font-size: 10.5px; font-weight: 600; padding: 2px 8px; border-radius: 10px; }
+  #vch .tag.ok { background: #e3f4ea; color: #1b6b43; } #vch .tag.wait { background: #fff4d6; color: #8a6412; } #vch .tag.rev { background: #fde8e4; color: #a33a26; }
+  #vch .cs-note { margin-top: 10px; background: #fff; border: 1px solid #e4e7eb; border-left: 3px solid var(--gold); border-radius: 8px; padding: 9px 12px; }
+  #vch .cs-note p { font-size: 12px; line-height: 1.5; color: #3e4c59; margin-top: 3px; }
+  #vch .cs-acts { background: #fff; border: 1px solid #e4e7eb; border-radius: 8px; padding: 10px 12px; align-self: start; }
+  #vch .act { display: flex; align-items: center; gap: 8px; padding: 7px 0; border-top: 1px solid #f0f2f4; font-size: 12px; color: #323f4b; }
+  #vch .cs-acts small + .act { border-top: 0; margin-top: 4px; }
+  #vch .act i { width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid #9aa5b1; flex: none; }
+  #vch .act.done i { background: var(--green3); border-color: var(--green3); box-shadow: inset 0 0 0 2px #fff; }
+  #vch .act.done span { color: #9aa5b1; text-decoration: line-through; }
+  #vch .act.now { background: #fff8e6; margin: 0 -12px; padding: 7px 12px; }
+  #vch .act.now i { border-color: #c9a24a; }
+  #vch .act em { margin-left: auto; font-style: normal; font-size: 10px; font-weight: 700; color: #8a6412; white-space: nowrap; }
+  #vch .cs-cap { text-align: center; margin: 16px auto 40px; font: italic 600 17px var(--serif); color: var(--gold-l); }
+  #vch .gift .gift-days { grid-template-columns: repeat(3, 1fr); max-width: 1080px; margin: 0 auto; }
+  #vch .gift .gday { grid-template-columns: 70px 1fr; align-items: start; }
+  #vch .gift .gday:hover { transform: translateY(-3px); }
+  #vch .gift .when { margin-top: 14px; }
+  #vch .gift-cta { max-width: 520px; margin: 26px auto 0; }
+  #vch .gift-cta .btn { width: 100%; }
+  @media (max-width: 920px) {
+    #vch .gift .gift-days { grid-template-columns: 1fr; }
+    #vch .cs-main { grid-template-columns: 1fr; }
+    #vch .cs-nav { flex-direction: row; overflow-x: auto; padding: 8px; border-right: 0; border-bottom: 1px solid #e4e7eb; }
+    #vch .cs-nav small { display: none; }
+    #vch .cs-nav a { white-space: nowrap; }
+    #vch .cs-cols { grid-template-columns: 1fr; }
+    #vch .cs-facts { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 560px) {
+    #vch .cs-search, #vch .cs-brand span, #vch .cs-user { display: none; }
+    #vch .cs-btns span:not(.pri) { display: none; }
+    #vch .cs-facts { grid-template-columns: 1fr 1fr; }
+    #vch .cs-facts div:last-child { grid-column: 1 / -1; }
+    #vch .cs-body { padding: 12px; }
+    #vch .cs-table td, #vch .cs-table th { padding: 7px 6px; }
+    #vch .cs-table td:nth-child(2), #vch .cs-table th:nth-child(2) { display: none; }
+    #vch .cs-train { font-size: 11px; }
+  }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -832,32 +919,82 @@
         <h2>Free Hands-On Claims Training Workshop <em>Inside Our Claims System</em></h2>
         <p class="lede">Don&rsquo;t just learn about claims. <b>Work real claim scenarios</b> in our claims system for three live evenings &mdash; included <b>FREE</b> when you join Victory Society.</p>
       </div>
-      <div class="gift-grid">
-        <div class="gift-days">
-          <div class="gday"><div class="gdate"><b>27</b><span>Dec</span></div><div><small>Evening 1</small><h3>Open Your First Claim</h3><p>Step into a simulated claims environment and learn your way around the system.</p></div></div>
-          <div class="gday"><div class="gdate"><b>28</b><span>Dec</span></div><div><small>Evening 2</small><h3>Investigate &amp; Document</h3><p>Review realistic claim scenarios and real-world claims documentation.</p></div></div>
-          <div class="gday"><div class="gdate"><b>29</b><span>Dec</span></div><div><small>Evening 3</small><h3>Make the Call</h3><p>Understand how claims decisions are made, and find your competencies and training gaps.</p></div></div>
-          <p class="when">Live evenings, 8 PM EST (time to be confirmed)</p>
+      <!-- CLAIMS SYSTEM (illustration of the training environment; fictional claim). Swap for a real screenshot anytime. -->
+      <div class="cs" aria-label="Illustration of a training claim inside the claims system">
+        <div class="cs-chrome"><i></i><i></i><i></i><span class="cs-url">claims.victoryinstitute.training / claim / TRN-27-000142</span></div>
+        <div class="cs-train"><b>Training Mode</b> Simulated claim &middot; fictional policyholder &middot; your work is reviewed live</div>
+        <div class="cs-top">
+          <div class="cs-brand"><svg class="ico"><use href="#vv-doc"/></svg><b>Victory Claims</b><span>Claim Center</span></div>
+          <div class="cs-search">Search claims, policies, contacts&hellip;</div>
+          <div class="cs-user"><span class="av">YOU</span>Trainee Adjuster</div>
         </div>
-        <div class="gift-side">
-          <!-- Illustration of a claim file. Swap for a real screenshot of your claims system when you have one. -->
-          <div class="sys" aria-label="Illustration of a claim file in the claims system">
-            <div class="sys-bar"><i></i><i></i><i></i><span>Victory Claims System &middot; Training</span></div>
-            <div class="sys-body">
-              <div class="sys-row"><div><small>Claim file</small><b>Scenario 04 &middot; Residential water damage</b></div><span class="pill">In review</span></div>
-              <div class="sys-tabs"><span class="done">Coverage</span><span class="done">Documentation</span><span class="cur">Estimate</span><span>Decision</span></div>
-              <div class="sys-lines"><i style="width:92%"></i><i style="width:76%"></i><i style="width:84%"></i><i style="width:58%"></i></div>
-              <div class="sys-foot"><span>Your next step</span><b>Review the estimate and decide coverage</b></div>
+        <div class="cs-main">
+          <aside class="cs-nav">
+            <small>Claim</small>
+            <a class="on"><svg class="ico"><use href="#vv-chart"/></svg>Summary</a>
+            <a><svg class="ico"><use href="#c-shield"/></svg>Policy &amp; Coverage</a>
+            <a><svg class="ico"><use href="#vv-target"/></svg>Loss Details</a>
+            <a><svg class="ico"><use href="#vv-group"/></svg>Parties Involved</a>
+            <a><svg class="ico"><use href="#vv-lanes"/></svg>Exposures</a>
+            <a><svg class="ico"><use href="#c-coins"/></svg>Reserves &amp; Payments</a>
+            <a><svg class="ico"><use href="#vv-doc"/></svg>Documents <em>6</em></a>
+            <a><svg class="ico"><use href="#vv-chat"/></svg>Notes</a>
+            <a><svg class="ico"><use href="#c-check"/></svg>Activities <em class="due">3</em></a>
+          </aside>
+          <div class="cs-body">
+            <div class="cs-head">
+              <div>
+                <div class="cs-crumb">Claims &rsaquo; Property &rsaquo; Homeowners</div>
+                <h4>Claim TRN-27-000142 <span class="st">Open &middot; In Review</span></h4>
+              </div>
+              <div class="cs-btns"><span>Assign</span><span>Actions &#9662;</span><span class="pri">Set Reserves</span></div>
+            </div>
+            <div class="cs-facts">
+              <div><small>Insured</small><b>Jordan Ellis</b></div>
+              <div><small>Policy</small><b>HO-3 &middot; HO-4471902</b></div>
+              <div><small>Date of loss</small><b>12/18/2026</b></div>
+              <div><small>Cause of loss</small><b>Water &middot; burst pipe</b></div>
+              <div><small>Deductible</small><b>$1,000</b></div>
+            </div>
+            <div class="cs-tabs"><span class="on">Exposures</span><span>Coverage Review</span><span>Estimate</span><span>Documents</span><span>History</span></div>
+            <div class="cs-cols">
+              <div class="cs-table">
+                <table>
+                  <thead><tr><th>Exposure</th><th>Coverage</th><th>Reserve</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Dwelling &ndash; kitchen &amp; subfloor</td><td>Cov A</td><td>$18,400</td><td><span class="tag ok">Open</span></td></tr>
+                    <tr><td>Personal property</td><td>Cov C</td><td>$4,250</td><td><span class="tag ok">Open</span></td></tr>
+                    <tr><td>Additional living expense</td><td>Cov D</td><td>$2,100</td><td><span class="tag wait">Pending</span></td></tr>
+                    <tr><td>Mold remediation</td><td>Endorsement</td><td>&mdash;</td><td><span class="tag rev">Review</span></td></tr>
+                  </tbody>
+                </table>
+                <div class="cs-note"><small>Adjuster note &middot; 12/19 2:14 PM</small><p>Spoke with insured. Plumber invoice and 14 photos received. Contractor estimate uploaded; verify line items against policy limits before setting reserves.</p></div>
+              </div>
+              <div class="cs-acts">
+                <small>Activities</small>
+                <div class="act done"><i></i><span>Contact insured within 24 hrs</span></div>
+                <div class="act done"><i></i><span>Verify coverage &amp; deductible</span></div>
+                <div class="act now"><i></i><span>Review contractor estimate</span><em>Due today</em></div>
+                <div class="act"><i></i><span>Set reserves</span></div>
+                <div class="act"><i></i><span>Coverage decision letter</span></div>
+              </div>
             </div>
           </div>
-          <ul class="gift-list">
-            <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>See what claims professionals actually do each day</li>
-            <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Get a feel for the work before your next investment</li>
-          </ul>
-          <!-- LINK: $47/month Victory Society Square payment link -->
-          <a class="btn gold big" href="https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee">Join &amp; Get My Free Workshop <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
-          <p class="gift-fine">Free with Victory Insider ($47/month, cancel anytime). Exclusive to members; not a public workshop.</p>
         </div>
+      </div>
+      <p class="cs-cap">What you&rsquo;ll work in: a practice claim file, start to finish, with Victoria guiding you live.</p>
+
+      <div class="gift-days">
+        <div class="gday"><div class="gdate"><b>27</b><span>Dec</span></div><div><small>Evening 1</small><h3>Open Your First Claim</h3><p>Log in to the claims system, take first notice of loss and learn your way around the claim file.</p></div></div>
+        <div class="gday"><div class="gdate"><b>28</b><span>Dec</span></div><div><small>Evening 2</small><h3>Investigate &amp; Document</h3><p>Work realistic claim scenarios: review coverage, documents, photos and estimates.</p></div></div>
+        <div class="gday"><div class="gdate"><b>29</b><span>Dec</span></div><div><small>Evening 3</small><h3>Make the Call</h3><p>Set reserves, make the coverage decision and find your strengths and training gaps.</p></div></div>
+      </div>
+      <p class="when">Live evenings, 8 PM EST (time to be confirmed)</p>
+
+      <div class="gift-cta">
+        <!-- LINK: $47/month Victory Society Square payment link -->
+        <a class="btn gold big" href="https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee">Join &amp; Get My Free Workshop <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+        <p class="gift-fine">Free with Victory Insider ($47/month, cancel anytime). Exclusive to members; not a public workshop.</p>
       </div>
     </div>
   </section>
