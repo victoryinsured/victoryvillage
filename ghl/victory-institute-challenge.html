@@ -391,6 +391,62 @@
   #vch .final p.signature { display: flex; width: fit-content; margin: 28px auto 26px; }
   #vch .dates b { margin-bottom: 8px; }
   #vch .day .when b { margin-bottom: 6px; }
+
+  /* exciting gift section */
+  #vch .gift { position: relative; overflow: hidden; background: radial-gradient(ellipse at 15% 0%, rgba(231,199,121,.18), transparent 45%), radial-gradient(ellipse at 90% 100%, rgba(29,77,62,.9), transparent 55%), #0b211a; padding: 92px 0; }
+  #vch .gift .wrap { display: block; }
+  #vch .gift-head { text-align: center; max-width: 900px; margin: 0 auto 44px; }
+  #vch .free-badge { display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(180deg, #f1d68f, var(--gold)); color: #1f1606; font: 800 13px var(--sans); letter-spacing: .22em; text-transform: uppercase; padding: 10px 20px; border-radius: 999px; box-shadow: 0 0 0 6px rgba(231,199,121,.15), 0 0 40px rgba(231,199,121,.45); animation: vch-pulse 2.4s ease-in-out infinite; }
+  #vch .free-badge .ico { width: 20px; height: 20px; stroke-width: 2; }
+  @keyframes vch-pulse { 0%,100% { box-shadow: 0 0 0 6px rgba(231,199,121,.15), 0 0 40px rgba(231,199,121,.4); } 50% { box-shadow: 0 0 0 12px rgba(231,199,121,.06), 0 0 60px rgba(231,199,121,.6); } }
+  #vch .gift-head h2 { font-size: clamp(34px, 4.6vw, 58px); color: #fffaf0; margin: 22px 0 14px; }
+  #vch .gift-head h2 em { display: block; color: var(--gold-l); }
+  #vch .gift-head .lede { font-size: 18.5px; color: #e3dac6; max-width: 720px; margin: 0 auto; }
+  #vch .gift-head .lede b { color: #fffaf0; }
+  #vch .gift-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  #vch .gift-days { display: grid; gap: 14px; }
+  #vch .gday { display: grid; grid-template-columns: 84px 1fr; gap: 20px; align-items: center; padding: 20px 22px; border-radius: 14px; background: rgba(255,250,240,.04); border: 1px solid rgba(231,199,121,.3); transition: border-color .2s, transform .2s; }
+  #vch .gday:hover { border-color: var(--gold); transform: translateX(4px); }
+  #vch .gdate { text-align: center; padding: 10px 0; border-radius: 10px; background: linear-gradient(180deg, #f1d68f, var(--gold)); color: #1f1606; }
+  #vch .gdate b { display: block; font: 700 34px/1 var(--serif); }
+  #vch .gdate span { font: 700 11px var(--sans); letter-spacing: .18em; text-transform: uppercase; }
+  #vch .gday small { font: 700 11px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--gold-l); }
+  #vch .gday h3 { font-size: 22px; color: #fffaf0; margin: 3px 0 4px; }
+  #vch .gday p { font-size: 14.5px; color: #cfc4ad; }
+  #vch .gift .when { margin-top: 4px; font-size: 14px; color: #a99f88; text-align: center; }
+  #vch .sys { border-radius: 14px; overflow: hidden; background: #fbf6ec; border: 2px solid var(--gold); box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 40px rgba(231,199,121,.2); }
+  #vch .sys-bar { display: flex; align-items: center; gap: 6px; padding: 11px 14px; background: var(--green); }
+  #vch .sys-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(231,199,121,.6); }
+  #vch .sys-bar span { margin-left: 10px; font: 600 12px var(--sans); color: #e3dac6; letter-spacing: .04em; }
+  #vch .sys-body { padding: 20px 22px 22px; color: var(--ink); }
+  #vch .sys-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  #vch .sys-row small { display: block; font: 600 10.5px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink2); }
+  #vch .sys-row b { font: 700 17px/1.3 var(--serif); }
+  #vch .sys .pill { flex: none; font: 700 11px var(--sans); padding: 5px 10px; border-radius: 999px; background: #f6e7c0; color: #6b4d12; }
+  #vch .sys-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 18px 0 16px; }
+  #vch .sys-tabs span { font: 600 11.5px var(--sans); text-align: center; padding: 8px 4px; border-radius: 8px; background: #efe6d6; color: var(--ink2); }
+  #vch .sys-tabs .done { background: var(--green3); color: #fff; }
+  #vch .sys-tabs .cur { background: var(--gold); color: #1f1606; box-shadow: 0 0 0 2px #f1d68f; }
+  #vch .sys-lines { display: grid; gap: 8px; }
+  #vch .sys-lines i { display: block; height: 9px; border-radius: 6px; background: #e8dcc6; }
+  #vch .sys-foot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; font-size: 13px; }
+  #vch .sys-foot span { color: var(--ink2); }
+  #vch .gift-list { list-style: none; display: grid; gap: 10px; margin: 22px 0 22px; }
+  #vch .gift-list li { display: flex; gap: 12px; align-items: center; font-size: 16px; color: #f1e8da; }
+  #vch .gift-list .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--gold); color: #1f1606; display: grid; place-items: center; flex: none; }
+  #vch .gift-list .dot .ico { width: 13px; height: 13px; stroke-width: 3; }
+  #vch .gift-side .btn { width: 100%; }
+  #vch .gift-fine { margin-top: 12px; font-size: 13px; color: #a99f88; text-align: center; }
+  @media (max-width: 920px) { #vch .gift-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) {
+    #vch .gift { padding: 64px 0; }
+    #vch .gday { grid-template-columns: 64px 1fr; gap: 14px; padding: 16px; }
+    #vch .gdate b { font-size: 26px; }
+    #vch .free-badge { font-size: 11.5px; letter-spacing: .16em; }
+    #vch .sys-tabs span { font-size: 10px; }
+    #vch .sys-foot { flex-direction: column; gap: 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) { #vch .free-badge { animation: none; } }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -757,38 +813,51 @@
             <li><svg class="ico"><use href="#c-check"/></svg>Personalized job opportunity board</li>
             <li><svg class="ico"><use href="#c-check"/></svg>Targeted six-figure opportunities (when available)</li>
             <li><svg class="ico"><use href="#c-check"/></svg>Job application tracker &amp; ongoing job matches</li>
-            <li><svg class="ico"><use href="#c-check"/></svg>The 3-Day Hands-On Claims Experience (exclusive gift)</li>
+            <li><svg class="ico"><use href="#c-check"/></svg><b>FREE</b> 3-Day Claims Training Workshop inside our claims system</li>
           </ul>
           <!-- LINK: $47 Victory Society checkout -->
           <a class="btn gold" href="https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee">Join Victory Society <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
         </div>
       </div>
-      <div class="cmp-wrap"><table class="cmp"><thead><tr><th>What&rsquo;s included</th><th>Explorer</th><th>Strategist</th><th>Insider</th></tr></thead><tbody><tr><td>Five live sessions, bonus session, both tracks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Workbook, daily missions, free community</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Replays through December 31</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Introductory assessment</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>In-depth assessment and personalized report</td><td class="n">&mdash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>VIP group Q&amp;A</td><td class="n">&mdash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Career HQ, job board, job tracking</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="y">&#10003;</td></tr><tr><td>Private member community and resources</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="y">&#10003;</td></tr><tr><td>3-Day Hands-On Claims Experience</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="y">&#10003;</td></tr><tr><td>Price</td><td>Free</td><td>$27 once</td><td>$47 / month</td></tr></tbody></table></div>
+      <div class="cmp-wrap"><table class="cmp"><thead><tr><th>What&rsquo;s included</th><th>Explorer</th><th>Strategist</th><th>Insider</th></tr></thead><tbody><tr><td>Five live sessions, bonus session, both tracks</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Workbook, daily missions, free community</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Replays through December 31</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Introductory assessment</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>In-depth assessment and personalized report</td><td class="n">&mdash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>VIP group Q&amp;A</td><td class="n">&mdash;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><td>Career HQ, job board, job tracking</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="y">&#10003;</td></tr><tr><td>Private member community and resources</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="y">&#10003;</td></tr><tr><td>FREE 3-Day Claims Training Workshop</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="y">&#10003;</td></tr><tr><td>Price</td><td>Free</td><td>$27 once</td><td>$47 / month</td></tr></tbody></table></div>
       <p class="after">Victory Insider renews at $47 a month until you cancel and includes the $27 VIP experience. Figures describe goals, not guarantees.</p>
     </div>
   </section>
 
-  <!-- MEMBERS' JOINING GIFT -->
-  <section class="gift">
+  <!-- MEMBERS' JOINING GIFT: FREE claims training workshop -->
+  <section class="gift" id="vch-gift">
     <div class="wrap">
-      <div>
-        <div class="eyebrow">Victory Society Joining Gift</div>
-        <h2>The 3-Day Hands-On <em>Claims Experience</em></h2>
-        <p class="lede">An exclusive gift for Victory Insider members. Not a public workshop.</p>
-        <div class="dates"><div><b>27</b><span>December</span></div><div><b>28</b><span>December</span></div><div><b>29</b><span>December</span></div></div>
-        <p class="when">Evenings, 8 PM EST (time to be confirmed)</p>
+      <div class="gift-head">
+        <span class="free-badge"><svg class="ico"><use href="#c-gift"/></svg>Free Bonus Workshop</span>
+        <h2>Free Hands-On Claims Training Workshop <em>Inside Our Claims System</em></h2>
+        <p class="lede">Don&rsquo;t just learn about claims. <b>Work real claim scenarios</b> in our claims system for three live evenings &mdash; included <b>FREE</b> when you join Victory Society.</p>
       </div>
-      <div class="gift-card">
-        <ul>
-          <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Step into a simulated claims environment</li>
-          <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Work with real-world claims documentation</li>
-          <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Review realistic claim scenarios</li>
-          <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Understand how claims decisions are made</li>
-          <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Identify your relevant competencies and training gaps</li>
-          <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>See what claims professionals actually do each day</li>
-        </ul>
-        <!-- LINK: $47/month Victory Society Square payment link -->
-        <a class="btn gold" href="https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee">Join Victory Society <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+      <div class="gift-grid">
+        <div class="gift-days">
+          <div class="gday"><div class="gdate"><b>27</b><span>Dec</span></div><div><small>Evening 1</small><h3>Open Your First Claim</h3><p>Step into a simulated claims environment and learn your way around the system.</p></div></div>
+          <div class="gday"><div class="gdate"><b>28</b><span>Dec</span></div><div><small>Evening 2</small><h3>Investigate &amp; Document</h3><p>Review realistic claim scenarios and real-world claims documentation.</p></div></div>
+          <div class="gday"><div class="gdate"><b>29</b><span>Dec</span></div><div><small>Evening 3</small><h3>Make the Call</h3><p>Understand how claims decisions are made, and find your competencies and training gaps.</p></div></div>
+          <p class="when">Live evenings, 8 PM EST (time to be confirmed)</p>
+        </div>
+        <div class="gift-side">
+          <!-- Illustration of a claim file. Swap for a real screenshot of your claims system when you have one. -->
+          <div class="sys" aria-label="Illustration of a claim file in the claims system">
+            <div class="sys-bar"><i></i><i></i><i></i><span>Victory Claims System &middot; Training</span></div>
+            <div class="sys-body">
+              <div class="sys-row"><div><small>Claim file</small><b>Scenario 04 &middot; Residential water damage</b></div><span class="pill">In review</span></div>
+              <div class="sys-tabs"><span class="done">Coverage</span><span class="done">Documentation</span><span class="cur">Estimate</span><span>Decision</span></div>
+              <div class="sys-lines"><i style="width:92%"></i><i style="width:76%"></i><i style="width:84%"></i><i style="width:58%"></i></div>
+              <div class="sys-foot"><span>Your next step</span><b>Review the estimate and decide coverage</b></div>
+            </div>
+          </div>
+          <ul class="gift-list">
+            <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>See what claims professionals actually do each day</li>
+            <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Get a feel for the work before your next investment</li>
+          </ul>
+          <!-- LINK: $47/month Victory Society Square payment link -->
+          <a class="btn gold big" href="https://link.fastpaydirect.com/payment-link/6b0b4e4321a48a3872d2a2ee">Join &amp; Get My Free Workshop <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+          <p class="gift-fine">Free with Victory Insider ($47/month, cancel anytime). Exclusive to members; not a public workshop.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -820,7 +889,7 @@
         <details><summary>Can I explore both tracks?</summary><p>Yes. Every ticket includes both The Independent Adjuster and The Claims Professional. You can focus on one or explore both.</p></details>
         <details><summary>What if I can&rsquo;t attend live?</summary><p>Replays are available inside the challenge community through December 31, 2026.</p></details>
         <details><summary>Is the challenge really free?</summary><p>Yes. Career Explorer is free and includes all five live sessions, the bonus session, both tracks, the workbook, daily missions and replays through December 31. Paid tickets are optional.</p></details>
-        <details><summary>What&rsquo;s included with each ticket?</summary><p>Explorer is the full challenge. Strategist ($27 once) adds the in-depth assessment, your personalized career intelligence report and the VIP Q&amp;A. Insider ($47 a month) adds Victory Society membership, Career HQ, the job board and the 3-Day Hands-On Claims Experience.</p></details>
+        <details><summary>What&rsquo;s included with each ticket?</summary><p>Explorer is the full challenge. Strategist ($27 once) adds the in-depth assessment, your personalized career intelligence report and the VIP Q&amp;A. Insider ($47 a month) adds Victory Society membership, Career HQ, the job board and a FREE 3-Day Claims Training Workshop inside our claims system.</p></details>
         <details><summary>Is Victory Society a recurring subscription?</summary><p>Yes. Victory Insider is $47 a month and renews monthly until you cancel. You can cancel anytime before your next billing date; cancellation stops future charges.</p></details>
         <details><summary>Does participation guarantee a job or salary?</summary><p>No. The challenge helps you understand opportunities and plan your next steps. Results depend on your experience, qualifications, location, employer requirements and the effort you put in.</p></details>
       </div>
