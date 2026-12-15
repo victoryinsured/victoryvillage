@@ -567,6 +567,14 @@
   @keyframes vch-shine { 0% { left: -60%; } 55%, 100% { left: 130%; } }
   @media (max-width: 560px) { #vch .btn.mega { padding: 22px 18px; font-size: 19px; } }
   @media (prefers-reduced-motion: reduce) { #vch .btn.mega, #vch .btn.mega::after { animation: none; } }
+
+  /* glowing Join Both Tracks */
+  #vch .both .btn.mega.both-mega { width: auto; flex: none; padding: 24px 42px; font-size: clamp(19px, 1.8vw, 23px); }
+  #vch .both .btn.mega.both-mega { border-color: #fff3cf; animation: vch-glow-light 2s ease-in-out infinite; }
+  @keyframes vch-glow-light { 0%,100% { box-shadow: 0 0 0 4px rgba(201,162,74,.28), 0 0 26px rgba(201,150,40,.65), 0 0 60px rgba(201,150,40,.35), 0 14px 30px rgba(110,80,20,.35); }
+                              50% { box-shadow: 0 0 0 9px rgba(201,162,74,.16), 0 0 44px rgba(214,160,40,.95), 0 0 100px rgba(214,160,40,.55), 0 14px 30px rgba(110,80,20,.35); } }
+  @media (max-width: 920px) { #vch .both .btn.mega.both-mega { width: 100%; } }
+  @media (max-width: 560px) { #vch .both .btn.mega.both-mega { padding: 20px 18px; font-size: 19px; } }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -813,7 +821,7 @@
         <span class="sep"></span>
         <div><h3>Want Both?</h3><p>Every ticket includes both tracks, the full workbook and expanded career strategies.</p><p class="myth">Independent adjusting does not automatically mean field work, and staff adjusting does not automatically mean desk work.</p></div>
         <!-- LINK: free registration (both tracks included) -->
-        <a class="btn gold" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Join Both Tracks <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+        <a class="btn gold mega both-mega" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Join Both Tracks <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
       </div>
     </div>
   </section>
