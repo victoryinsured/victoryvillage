@@ -536,10 +536,11 @@
   }
 
   /* claims screen + calendar side by side */
-  #vch .gift-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: stretch; max-width: 1200px; margin: 0 auto; }
+  #vch .gift-split { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px; align-items: stretch; max-width: 1200px; margin: 0 auto; }
   #vch .gift-split .cs { max-width: none; margin: 0; }
   #vch .gift .gift-split .gift-days { grid-template-columns: 1fr; grid-template-rows: repeat(3, 1fr); max-width: none; margin: 0; gap: 14px; }
   #vch .gift .gift-split .gday { grid-template-columns: 62px 1fr; gap: 14px; padding: 16px 18px; align-items: center; }
+  #vch .gift .gift-split .gift-days { order: -1; }
   #vch .gift-split .gdate b { font-size: 28px; }
   #vch .gift-split .gday h3 { font-size: 19px; }
   #vch .gift-split .gday p { font-size: 13.5px; line-height: 1.45; }
@@ -547,6 +548,7 @@
   @media (max-width: 1080px) {
     #vch .gift-split { grid-template-columns: 1fr; }
     #vch .gift .gift-split .gift-days { grid-template-columns: repeat(3, 1fr); grid-template-rows: none; }
+    #vch .gift .gift-split .gift-days { order: 0; }
   }
   @media (max-width: 920px) { #vch .gift .gift-split .gift-days { grid-template-columns: 1fr; } }
   @media (max-width: 1000px) {
