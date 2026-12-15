@@ -534,6 +534,21 @@
     #vch .cs-table td:nth-child(2), #vch .cs-table th:nth-child(2) { display: none; }
     #vch .cs-train { font-size: 11px; }
   }
+
+  /* claims screen + calendar side by side */
+  #vch .gift-split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: stretch; max-width: 1200px; margin: 0 auto; }
+  #vch .gift-split .cs { max-width: none; margin: 0; }
+  #vch .gift .gift-split .gift-days { grid-template-columns: 1fr; grid-template-rows: repeat(3, 1fr); max-width: none; margin: 0; gap: 14px; }
+  #vch .gift .gift-split .gday { grid-template-columns: 62px 1fr; gap: 14px; padding: 16px 18px; align-items: center; }
+  #vch .gift-split .gdate b { font-size: 28px; }
+  #vch .gift-split .gday h3 { font-size: 19px; }
+  #vch .gift-split .gday p { font-size: 13.5px; line-height: 1.45; }
+  #vch .gift .gift-split + .cs-cap { margin: 22px auto 6px; }
+  @media (max-width: 1080px) {
+    #vch .gift-split { grid-template-columns: 1fr; }
+    #vch .gift .gift-split .gift-days { grid-template-columns: repeat(3, 1fr); grid-template-rows: none; }
+  }
+  @media (max-width: 920px) { #vch .gift .gift-split .gift-days { grid-template-columns: 1fr; } }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -919,6 +934,7 @@
         <h2>Free Hands-On Claims Training Workshop <em>Inside Our Claims System</em></h2>
         <p class="lede">Don&rsquo;t just learn about claims. <b>Work real claim scenarios</b> in our claims system for three live evenings &mdash; included <b>FREE</b> when you join Victory Society.</p>
       </div>
+      <div class="gift-split">
       <!-- CLAIMS SYSTEM (illustration of the training environment; fictional claim). Swap for a real screenshot anytime. -->
       <div class="cs" aria-label="Illustration of a training claim inside the claims system">
         <div class="cs-chrome"><i></i><i></i><i></i><span class="cs-url">claims.victoryinstitute.training / claim / TRN-27-000142</span></div>
@@ -951,9 +967,9 @@
             </div>
             <div class="cs-facts">
               <div><small>Insured</small><b>Jordan Ellis</b></div>
-              <div><small>Policy</small><b>HO-3 &middot; HO-4471902</b></div>
+              <div><small>Policy</small><b>HO-4471902</b></div>
               <div><small>Date of loss</small><b>12/18/2026</b></div>
-              <div><small>Cause of loss</small><b>Water &middot; burst pipe</b></div>
+              <div><small>Cause of loss</small><b>Burst pipe</b></div>
               <div><small>Deductible</small><b>$1,000</b></div>
             </div>
             <div class="cs-tabs"><span class="on">Exposures</span><span>Coverage Review</span><span>Estimate</span><span>Documents</span><span>History</span></div>
@@ -982,13 +998,14 @@
           </div>
         </div>
       </div>
-      <p class="cs-cap">What you&rsquo;ll work in: a practice claim file, start to finish, with Victoria guiding you live.</p>
 
       <div class="gift-days">
         <div class="gday"><div class="gdate"><b>27</b><span>Dec</span></div><div><small>Evening 1</small><h3>Open Your First Claim</h3><p>Log in to the claims system, take first notice of loss and learn your way around the claim file.</p></div></div>
         <div class="gday"><div class="gdate"><b>28</b><span>Dec</span></div><div><small>Evening 2</small><h3>Investigate &amp; Document</h3><p>Work realistic claim scenarios: review coverage, documents, photos and estimates.</p></div></div>
         <div class="gday"><div class="gdate"><b>29</b><span>Dec</span></div><div><small>Evening 3</small><h3>Make the Call</h3><p>Set reserves, make the coverage decision and find your strengths and training gaps.</p></div></div>
       </div>
+      </div>
+      <p class="cs-cap">What you&rsquo;ll work in: a practice claim file, start to finish, with Victoria guiding you live.</p>
       <p class="when">Live evenings, 8 PM EST (time to be confirmed)</p>
 
       <div class="gift-cta">
