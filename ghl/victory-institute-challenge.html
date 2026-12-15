@@ -637,6 +637,71 @@
     #vch .quote5 { padding: 18px 18px 14px; }
     #vch .btn.mega.hero-mega { width: 100%; padding: 20px 16px; font-size: 19px; white-space: normal; }
   }
+
+  /* hero v3 (mockup layout): map left, centered copy right, years band */
+  #vch .attn { background: var(--cream); color: var(--green); text-align: center; padding: 9px 16px; font: italic 600 clamp(14px, 1.5vw, 18px) var(--serif); border-bottom: 1px solid var(--line); }
+  #vch .attn b { display: inline-block; background: var(--green); color: var(--gold-l); font-style: italic; padding: 3px 16px; margin-right: 10px; transform: skewX(-12deg); }
+  #vch .hero .wrap.hero-m { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr); gap: 40px; align-items: center; width: min(1200px, 100% - 64px); padding: 40px 0 50px; }
+  #vch .hero .hero-m .map-card { margin: 0; padding: 0; max-width: none; }
+  #vch .hero .hero-m .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding: 22px 16px 24px; }
+  #vch .hero .hero-m .col-label { font-size: 9.5px; letter-spacing: .14em; white-space: normal; min-height: 2.6em; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 12px; }
+  #vch .hero .hero-m .mnode { font-size: 11.5px; padding: 8px 9px; gap: 6px; min-height: 36px; }
+  #vch .hero .hero-m .mnode .ico { width: 13px; height: 13px; }
+  #vch .hero .hero-m .col-nodes { gap: 9px; }
+  #vch .hero .hero-m p.map-hint { margin-top: 12px; }
+  #vch .hero-copy3 { text-align: center; }
+  #vch .campaign3 { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; font: italic 700 clamp(16px, 1.6vw, 20px) var(--serif); color: var(--gold-l); letter-spacing: .02em; text-transform: uppercase; }
+  #vch .campaign3::before, #vch .campaign3::after { content: ""; width: 54px; height: 1px; background: var(--gold); }
+  #vch .hero .hero-copy3 h1 { white-space: nowrap; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; margin: 10px 0 16px; }
+  #vch .hero .hero-copy3 h1 em { display: inline; color: var(--gold-l); font-style: italic; }
+  #vch .hero p.sales3 { max-width: 600px; margin: 0 auto; font: 600 clamp(19px, 1.75vw, 24px)/1.38 var(--serif); color: #fffaf0; }
+  #vch .sales3 .hl { color: var(--gold-l); font-style: italic; font-weight: 700; }
+  #vch .free-pill { display: inline-block; margin: 20px auto 10px; padding: 9px 22px; border-radius: 999px; background: rgba(231,199,121,.14); border: 1px solid rgba(231,199,121,.45); font: 600 clamp(15px, 1.4vw, 18px) var(--serif); color: #fffaf0; }
+  #vch .free-pill b { color: var(--gold-l); }
+  #vch .hero p.plus { max-width: 560px; margin: 0 auto 20px; font-size: 15.5px; color: #e3dac6; }
+  #vch .hero p.plus b { color: var(--gold-l); }
+  #vch .hero-copy3 .btn.mega.hero-mega { width: 100%; max-width: 560px; padding: 22px 28px; font-size: clamp(18px, 1.7vw, 22px); }
+  #vch .hero p.seat { display: flex; align-items: center; justify-content: center; gap: 8px; max-width: none; margin: 16px auto 0; font-size: 15px; color: #f1e8da; }
+  #vch .hero p.seat .ico { width: 18px; height: 18px; color: var(--gold-l); }
+  #vch .hero p.seat b { color: var(--gold-l); font-weight: 600; }
+  #vch .hero p.replay3 { max-width: none; margin: 6px auto 0; font-size: 13px; color: #a99f88; }
+  #vch .years { background: linear-gradient(180deg, #fbf6ec, var(--cream)); padding: 54px 0 50px; text-align: center; border-bottom: 1px solid var(--line); }
+  #vch .y-top { font: 700 clamp(22px, 2.4vw, 32px) var(--serif); color: var(--ink); }
+  #vch .y-row { display: flex; align-items: center; justify-content: center; gap: 22px; margin: 10px 0; }
+  #vch .y-row i, #vch .y-sig i { flex: 1; max-width: 120px; height: 2px; background: var(--gold); }
+  #vch .y-big { background: var(--green); color: #fffaf0; font: 700 clamp(34px, 5vw, 64px)/1 var(--serif); padding: 12px 34px 14px; letter-spacing: .01em; box-shadow: 0 12px 30px rgba(15,42,34,.25); }
+  #vch .years h2 { font-size: clamp(24px, 2.8vw, 36px); color: var(--ink); }
+  #vch .y-sub { margin: 10px auto 0; max-width: 760px; font: italic 500 17px var(--serif); color: var(--ink2); }
+  #vch .y-sig { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 22px 0 30px; }
+  #vch .y-sig span { font: italic 700 clamp(20px, 2.2vw, 28px) var(--serif); color: var(--green); background: linear-gradient(90deg, transparent, rgba(231,199,121,.35) 15%, rgba(231,199,121,.35) 85%, transparent); padding: 4px 34px; }
+  #vch .y-sig em { color: var(--gold-d); }
+  #vch .y-icons { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1020px; margin: 0 auto; }
+  #vch .y-icons b { max-width: 190px; }
+  #vch .y-icons > div { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 6px 16px; text-align: left; }
+  #vch .y-icons > div + div { border-left: 2px solid var(--gold); }
+  #vch .yi { width: 58px; height: 58px; border-radius: 50%; background: #efe2c6; display: grid; place-items: center; flex: none; }
+  #vch .yi .ico { width: 30px; height: 30px; color: var(--green3); stroke-width: 1.5; }
+  #vch .y-icons b { font: 700 clamp(16px, 1.6vw, 20px)/1.2 var(--serif); color: var(--ink); }
+  @media (max-width: 1080px) {
+    #vch .hero .wrap.hero-m { grid-template-columns: 1fr; gap: 30px; }
+    #vch .hero-copy3 { order: -1; }
+    #vch .hero .hero-copy3 h1 { white-space: normal; font-size: clamp(38px, 8vw, 56px); }
+    #vch .hero .hero-m .map-card { max-width: 860px; margin: 0 auto; width: 100%; }
+  }
+  @media (max-width: 700px) {
+    #vch .y-icons { grid-template-columns: 1fr; gap: 14px; }
+    #vch .y-icons > div { justify-content: flex-start; }
+    #vch .y-icons > div + div { border-left: 0; }
+    #vch .y-row i, #vch .y-sig i { display: none; }
+    #vch .y-big { padding: 10px 18px 12px; }
+  }
+  @media (max-width: 560px) {
+    #vch .attn { font-size: 13.5px; }
+    #vch .attn b { display: table; margin: 0 auto 4px; }
+    #vch .campaign3::before, #vch .campaign3::after { width: 24px; }
+    #vch .hero p.seat { flex-wrap: wrap; font-size: 14px; }
+    #vch .y-sig span { padding: 4px 10px; }
+  }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -737,20 +802,12 @@
     </div>
   </header>
 
+  <!-- ATTENTION STRIP -->
+  <div class="attn"><b>Attention:</b> Experienced professionals ready to earn more without starting over&hellip;</div>
+
   <!-- HERO -->
   <section class="hero" id="vch-top">
-    <div class="wrap hero-split">
-      <div class="hero-copy2">
-        <div class="presented"><span>Presented by</span> Victory Institute</div>
-        <div class="campaign">New Year. New Career.</div>
-        <h1>Unlock Your <em>Career Gold!</em></h1>
-        <blockquote class="quote5">
-          <p>&ldquo;Give Me <span class="hl">Just 5 Days</span>, and I&rsquo;ll Show You How to <u>Leverage Your Experience</u> to <span class="hl">Maximize Your Earning Potential</span> in the Claims Industry!&rdquo;</p>
-          <cite>&mdash; Victoria Reynolds, Founder, Victory Institute</cite>
-        </blockquote>
-        <p class="signature"><span>Stop Starting Over.</span> <span>Start Capitalizing.</span></p>
-        <p class="desc">Discover your value. Explore higher-paying career opportunities. Position yourself for your next career move.</p>
-      </div>
+    <div class="wrap hero-m">
       <!-- CAREER MAP (same interactive map as the Victory Society sales page) -->
       <div class="map-card" aria-label="Career Intelligence Map">
         <div class="map-cols" id="vch-map-cols">
@@ -763,12 +820,34 @@
         <p class="map-hint">Pick your experience &middot; Hover a role to trace the route</p>
         <p class="sr-only" id="vch-web-text" aria-live="polite"></p>
       </div>
+      <div class="hero-copy3">
+        <div class="presented"><span>Presented by</span> Victory Institute</div>
+        <div class="campaign3"><span>New Year. New Career.</span></div>
+        <h1>Unlock Your Career <em>Gold!</em></h1>
+        <p class="sales3">&ldquo;Give Me <span class="hl">Just 5 Days</span>, and I&rsquo;ll Show You How to Leverage Your Experience to <span class="hl">Maximize Your Earning Potential</span> in the Claims Industry!&rdquo;</p>
+        <div class="free-pill">Join the 5-Day Claims Career Challenge <b>(FOR FREE)</b></div>
+        <p class="plus"><b>PLUS,</b> get a <b>FREE</b> Career Discovery Assessment to see where your experience could take you!</p>
+        <!-- LINK: free registration = the Career Assessment -->
+        <a class="btn gold mega hero-mega" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Yes! Help Me Unlock My Career Gold! <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+        <p class="seat"><svg class="ico"><use href="#c-cal"/></svg>Reserve your FREE seat for <b>December 17&ndash;21</b> &middot; <b>Live at 8 PM EST</b></p>
+        <p class="replay3">Can&rsquo;t attend live? Replays are available through December 31.</p>
+      </div>
     </div>
-    <div class="hero-cta-row">
-      <!-- LINK: free registration = the Career Assessment -->
-      <a class="btn gold mega hero-mega" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Yes! Help Me Unlock My Career Gold! <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
-      <div class="cta-sub">Reserve my FREE seat &middot; Free 5-day live challenge</div>
-      <p class="replay-note">Can&rsquo;t attend live? Replays are available through December 31.</p>
+  </section>
+
+  <!-- YEARS BAND -->
+  <section class="years">
+    <div class="wrap">
+      <p class="y-top">What If the Experience You&rsquo;ve Spent</p>
+      <div class="y-row"><i></i><div class="y-big">10, 15, or 20 Years</div><i></i></div>
+      <h2>Building Is the Key to Your Next Higher-Paying Career?</h2>
+      <p class="y-sub">You may not need to start over. You may simply need to discover a market that values what you already know.</p>
+      <div class="y-sig"><i></i><span>Stop Starting Over. <em>Start Capitalizing.</em></span><i></i></div>
+      <div class="y-icons">
+        <div><span class="yi"><svg class="ico"><use href="#c-gem"/></svg></span><b>Discover Your Career Value</b></div>
+        <div><span class="yi"><svg class="ico"><use href="#c-laptop"/></svg></span><b>Explore Higher-Paying Claims Paths</b></div>
+        <div><span class="yi"><svg class="ico"><use href="#c-target"/></svg></span><b>Position Yourself for Your Next Move</b></div>
+      </div>
     </div>
   </section>
 
