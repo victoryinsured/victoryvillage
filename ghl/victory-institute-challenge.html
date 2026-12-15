@@ -619,6 +619,24 @@
   @keyframes vch-glow-outline { 0%,100% { box-shadow: 0 0 0 0 rgba(231,199,121,0), 0 0 10px rgba(231,199,121,.25); } 50% { box-shadow: 0 0 0 4px rgba(231,199,121,.16), 0 0 24px rgba(231,199,121,.5); } }
   @keyframes vch-glow-amber { 0%,100% { box-shadow: 0 0 0 0 rgba(201,150,40,0), 0 0 10px rgba(201,150,40,.3); } 50% { box-shadow: 0 0 0 4px rgba(201,150,40,.22), 0 0 24px rgba(201,150,40,.55); } }
   @media (prefers-reduced-motion: reduce) { #vch .btn, #vch .btn::after { animation: none !important; } }
+
+  /* "Give me 5 days" quote block + centered hero CTA */
+  #vch .quote5 { position: relative; margin: 6px 0 4px; padding: 22px 26px 18px; border-radius: 14px; background: linear-gradient(180deg, rgba(255,250,240,.07), rgba(255,250,240,.03)); border: 1px solid rgba(231,199,121,.45); box-shadow: inset 4px 0 0 var(--gold); }
+  #vch .hero .quote5 p { max-width: none; margin: 0; font: 700 clamp(21px, 2vw, 28px)/1.3 var(--serif); color: #fffaf0; letter-spacing: -.005em; }
+  #vch .quote5 .hl { color: var(--gold-l); }
+  #vch .quote5 u { text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+  #vch .quote5 cite { display: block; margin-top: 10px; font: italic 500 13.5px var(--sans); color: #cfc4ad; }
+  #vch .hero .hero-copy2 h1 { margin-bottom: 18px; }
+  #vch .hero .wrap.hero-split { padding-bottom: 26px; }
+  #vch .hero-cta-row { text-align: center; padding: 0 16px 8px; }
+  #vch .btn.mega.hero-mega { width: auto; max-width: 100%; padding: 26px 56px; font-size: clamp(20px, 2.2vw, 26px); }
+  #vch .hero-cta-row .cta-sub { margin-top: 14px; }
+  #vch .hero .hero-cta-row p.replay-note { margin: 10px auto 0; text-align: center; }
+  @media (max-width: 1080px) { #vch .quote5 { text-align: left; } }
+  @media (max-width: 560px) {
+    #vch .quote5 { padding: 18px 18px 14px; }
+    #vch .btn.mega.hero-mega { width: 100%; padding: 20px 16px; font-size: 19px; white-space: normal; }
+  }
   @media (max-width: 1000px) {
     #vch .map-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 22px 18px; }
     #vch .mnode { font-size: 12px; padding: 8px 10px; gap: 7px; }
@@ -726,13 +744,12 @@
         <div class="presented"><span>Presented by</span> Victory Institute</div>
         <div class="campaign">New Year. New Career.</div>
         <h1>Unlock Your <em>Career Gold!</em></h1>
-        <p class="sales">Give me just 5 days, and I&rsquo;ll show you how to leverage your experience to maximize your earning potential in the claims industry!</p>
+        <blockquote class="quote5">
+          <p>&ldquo;Give Me <span class="hl">Just 5 Days</span>, and I&rsquo;ll Show You How to <u>Leverage Your Experience</u> to <span class="hl">Maximize Your Earning Potential</span> in the Claims Industry!&rdquo;</p>
+          <cite>&mdash; Victoria Reynolds, Founder, Victory Institute</cite>
+        </blockquote>
         <p class="signature"><span>Stop Starting Over.</span> <span>Start Capitalizing.</span></p>
         <p class="desc">Discover your value. Explore higher-paying career opportunities. Position yourself for your next career move.</p>
-        <!-- LINK: free registration = the Career Assessment -->
-        <a class="btn gold big" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Yes! Help Me Unlock My Career Gold! <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
-        <div class="cta-sub">Reserve my FREE seat</div>
-        <p class="replay-note">Can&rsquo;t attend live? Replays are available through December 31.</p>
       </div>
       <!-- CAREER MAP (same interactive map as the Victory Society sales page) -->
       <div class="map-card" aria-label="Career Intelligence Map">
@@ -746,6 +763,12 @@
         <p class="map-hint">Pick your experience &middot; Hover a role to trace the route</p>
         <p class="sr-only" id="vch-web-text" aria-live="polite"></p>
       </div>
+    </div>
+    <div class="hero-cta-row">
+      <!-- LINK: free registration = the Career Assessment -->
+      <a class="btn gold mega hero-mega" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Yes! Help Me Unlock My Career Gold! <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+      <div class="cta-sub">Reserve my FREE seat &middot; Free 5-day live challenge</div>
+      <p class="replay-note">Can&rsquo;t attend live? Replays are available through December 31.</p>
     </div>
   </section>
 
