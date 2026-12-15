@@ -134,7 +134,7 @@
 
 
   /* career paths (two tracks) */
-  #vch .paths { background: var(--cream); padding: 74px 0 80px; border-top: 1px solid var(--line); }
+  #vch .paths { background: var(--cream); padding: 74px 0 0; border-top: 1px solid var(--line); }
   #vch .paths .head { text-align: center; margin-bottom: 38px; }
   #vch .paths .eyebrow { display: inline-flex; align-items: center; gap: 16px; color: var(--gold-d); }
   #vch .paths .eyebrow::before, #vch .paths .eyebrow::after { content: ""; width: 44px; height: 1px; background: var(--gold); }
@@ -164,7 +164,7 @@
   #vch .who .dot .ico { width: 13px; height: 13px; stroke-width: 3; }
   #vch .track .cta { padding: 22px 24px 26px; text-align: center; }
   #vch .track .cta .btn { width: min(100%, 420px); font-size: 17px; }
-  #vch .both { margin-top: 28px; display: flex; align-items: center; gap: 26px; background: linear-gradient(90deg, #fffdf8, var(--cream2)); border: 1px solid var(--gold); border-radius: 14px; padding: 24px 34px; }
+  #vch .both { margin: 56px calc(50% - 50vw) 0; display: flex; align-items: center; gap: 26px; background: linear-gradient(90deg, #fffdf8, var(--cream2)); border-top: 1px solid var(--gold); padding: 30px max(24px, calc(50vw - 600px)); }
   #vch .both > .ico { width: 54px; height: 54px; color: var(--gold-d); stroke-width: 1.3; }
   #vch .both .sep { width: 1px; align-self: stretch; background: var(--line); }
   #vch .both h3 { font-size: clamp(28px, 3vw, 40px); color: var(--green); }
@@ -186,7 +186,7 @@
     #vch .cards { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
     #vch .card.popular { transform: none; }
     #vch .tracks { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
-    #vch .both { flex-wrap: wrap; max-width: 640px; margin-left: auto; margin-right: auto; }
+    #vch .both { flex-wrap: wrap; }
     #vch .both .btn { margin-left: 0; width: 100%; }
   }
   @media (max-width: 700px) { #vch .hero h1 { white-space: normal; } }
@@ -202,7 +202,7 @@
     #vch .track-body { grid-template-columns: 1fr; padding: 22px 18px 4px; }
     #vch .track-top { padding: 20px 36% 20px 20px; }
     #vch .track .cta .btn { white-space: normal; font-size: 16px; }
-    #vch .both { padding: 22px 20px; gap: 14px; }
+    #vch .both { padding: 26px 16px; gap: 14px; }
     #vch .both .sep { display: none; }
     #vch .both > .ico { width: 42px; height: 42px; }
     #vch .paths .eyebrow::before, #vch .paths .eyebrow::after { display: none; }
@@ -261,7 +261,7 @@
         <p>Give me five days, and I&rsquo;ll show you how to identify claims career opportunities that could leverage the experience you already have.</p>
         <div class="hero-btns">
           <!-- LINK: free Career Discovery Assessment -->
-          <a class="btn gold" href="https://victoryinsured.com/victorysociety-assessment">Find My Six-Figure Career Lane <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+          <a class="btn gold" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Find My Six-Figure Career Lane <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
           <a class="btn outline-light" href="#vch-tickets">See Ticket Options</a>
         </div>
         <div class="ticks">
@@ -337,8 +337,8 @@
               </ul>
             </div>
           </div>
-          <!-- LINK: Catastrophe Track registration. PLACEHOLDER -->
-          <div class="cta"><a class="btn green" href="#vch-tickets">Join the Catastrophe Track <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a></div>
+          <!-- LINK: free registration (assessment) -->
+          <div class="cta"><a class="btn green" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Join the Catastrophe Track <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a></div>
         </div>
         <div class="track">
           <div class="track-top" style="--img:url('data:image/jpeg;base64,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')">
@@ -358,16 +358,16 @@
               </ul>
             </div>
           </div>
-          <!-- LINK: Professional Track registration. PLACEHOLDER -->
-          <div class="cta"><a class="btn green" href="#vch-tickets">Join the Professional Track <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a></div>
+          <!-- LINK: free registration (assessment) -->
+          <div class="cta"><a class="btn green" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Join the Professional Track <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a></div>
         </div>
       </div>
       <div class="both">
         <svg class="ico"><use href="#c-layers"/></svg>
         <span class="sep"></span>
         <div><h3>Want Both?</h3><p>Get access to both tracks, the full workbook, and expanded career strategies.</p></div>
-        <!-- LINK: both-tracks registration. PLACEHOLDER -->
-        <a class="btn gold" href="#vch-tickets">Join Both Tracks <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+        <!-- LINK: free registration (both tracks included) -->
+        <a class="btn gold" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Join Both Tracks <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
       </div>
     </div>
   </section>
@@ -389,7 +389,7 @@
           <li><span class="dot"><svg class="ico"><use href="#c-check"/></svg></span>Your claims experience and licensing status</li>
         </ul>
         <!-- LINK: free Career Discovery Assessment -->
-        <a class="btn green" href="https://victoryinsured.com/victorysociety-assessment">Start My Free Assessment <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+        <a class="btn green" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Start My Free Assessment <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
         <p class="fine">Includes free challenge registration. No credit card required.</p>
       </div>
     </div>
@@ -414,8 +414,8 @@
             <li><svg class="ico"><use href="#c-check"/></svg>Challenge community access</li>
             <li><svg class="ico"><use href="#c-check"/></svg>Self-guided career research</li>
           </ul>
-          <!-- LINK: free challenge registration form. PLACEHOLDER until the GHL form exists -->
-          <a class="btn outline-dark" href="https://victoryinsured.com/victorysociety-assessment">Register for Free <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+          <!-- LINK: free registration = the Career Assessment (tags challenge sign-ups) -->
+          <a class="btn outline-dark" href="https://victoryinsured.com/victorysociety-assessment?ref=challenge">Register for Free <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
         </div>
 
         <div class="card popular">
@@ -431,8 +431,8 @@
             <li><svg class="ico"><use href="#c-check"/></svg>Qualification and training gaps</li>
             <li><svg class="ico"><use href="#c-check"/></svg>Exclusive VIP group Q&amp;A</li>
           </ul>
-          <!-- LINK: $27 checkout (the portal's /join page holds the $27 card). PLACEHOLDER until its GHL payment link is set -->
-          <a class="btn gold" href="https://joinvictorysociety.com/join">Buy Now &ndash; Get My Full Report <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
+          <!-- LINK: $27 Career Assessment Square payment link -->
+          <a class="btn gold" href="https://link.fastpaydirect.com/payment-link/6b15f65f69d7f15863abf202">Buy Now &ndash; Get My Full Report <svg class="ico" style="width:18px;height:18px"><use href="#c-arrow"/></svg></a>
         </div>
 
         <div class="card dark">
